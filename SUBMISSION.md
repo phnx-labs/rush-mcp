@@ -40,6 +40,7 @@ person's own Rush org is closed-world.
 | `cancel_session` | false | true | false | Stops a run and releases its sandbox; unsaved work in it is lost. |
 | `update_agent` | false | true | false | Replaces a saved agent's instructions and settings for every later run. |
 | `create_agent` | false | false | false | Adds a saved agent in the person's org; nothing existing changes. |
+| `create_project` | false | false | false | Adds a Project in the person's org; from a template, its automations start switched off. Nothing existing changes. |
 | `connect_account` | false | false | true | Returns a sign-in link for a third-party account; the person opens it. |
 | `get_session`, `wait_for_sessions`, `list_sessions`, `list_session_events`, `get_session_changes`, `get_session_artifact`, `list_agents`, `get_agent`, `list_projects`, `get_project`, `list_models`, `list_connections`, `list_repositories` | true | false | false | Read the person's own org; no change anywhere. |
 
