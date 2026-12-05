@@ -15,6 +15,16 @@ it well.
 - `run-in-parallel`: many independent tasks at once, one cloud computer each.
 - `save-an-agent`: a reusable agent with standing instructions, or one from Community.
 
+## Install
+
+In Claude Code:
+
+```sh
+claude plugin install rush-cloud --marketplace phnx-labs/rush-mcp
+```
+
+In claude.ai, add it from the plugin directory.
+
 ## Before you start
 
 You need a Rush account. Tasks on code also need the Rush GitHub App on the
