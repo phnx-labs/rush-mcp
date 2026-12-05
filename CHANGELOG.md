@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Claude's plugin lives in `plugins/rush-cloud/`: its manifest, icon, `.mcp.json`, README, license and the six skills. Anthropic's directory takes a folder that holds only the plugin's own files. `claude plugin install rush-cloud@phoenix` is unchanged; a local checkout loads with `claude --plugin-dir plugins/rush-cloud` instead of `--plugin-dir .`. Codex and Cursor read the same skills from there.
 - Cursor manifest `.cursor-plugin/plugin.json`, generated from `source/plugin.json` with the logo, skills and server, so a Cursor Marketplace listing shows the Rush logo. It passes Cursor's published schema (`cursor/plugins` `schemas/plugin.schema.json`), which allows only `name` and `email` in `author`.
 - `shortDescription` is "Hand a task to a cloud agent": OpenAI caps it at 30 characters. The long description no longer mentions a free trial, which OpenAI's plugin guidelines do not allow in listing copy.
 - `SUBMISSION.md` gives every test case the description, prompt, tools and expected behavior OpenAI's review form requires, and adds the annotation justifications, release notes, the reviewer account and domain-verification rows, and the sign-in hosts (`cloud.getrush.ai`, `id.phoenix.so`) it had left out.
