@@ -1,6 +1,6 @@
 // Writes every client's manifest from source/plugin.json, so the copies never drift.
 // `bun scripts/build.ts --check` fails when a generated file is out of date.
-import { readFile, writeFile, mkdir } from "node:fs/promises";
+import { readFile, writeFile, mkdir, copyFile } from "node:fs/promises";
 import { dirname, join, resolve } from "node:path";
 
 const root = resolve(import.meta.dir, "..");
@@ -9,25 +9,28 @@ const { name, plugin, marketplace, version, title, description, summary, url, re
 
 const identity = { name: plugin, version, description, author, homepage, keywords, license: "MIT", repository };
 const mcp = { mcpServers: { [name]: { type: "http", url } } };
+// Anthropic's directory takes a folder holding only the plugin's own files, so Claude's plugin lives here.
+const claudeDir = `plugins/${plugin}`;
 
 const files: Record<string, unknown> = {
-  ".claude-plugin/plugin.json": {
+  [`${claudeDir}/.claude-plugin/plugin.json`]: {
     ...identity,
     displayName: ui.displayName,
-    icon: ui.logo,
+    icon: ".claude-plugin/icon.png",
     documentationUrl: documentation,
     supportUrl: ui.supportURL,
     privacyPolicyUrl: ui.privacyPolicyURL,
     termsOfServiceUrl: ui.termsOfServiceURL,
   },
+  [`${claudeDir}/.mcp.json`]: mcp,
   ".claude-plugin/marketplace.json": {
     name: marketplace,
     owner: { name: author.name, email: author.email, url: author.url },
     description,
-    plugins: [{ name: plugin, displayName: ui.displayName, source: "./", description, category: "development", tags: keywords }],
+    plugins: [{ name: plugin, displayName: ui.displayName, source: `./${claudeDir}`, description, category: "development", tags: keywords }],
   },
-  ".codex-plugin/plugin.json": { ...identity, interface: ui, skills: "./skills/", mcpServers: "./.mcp.json" },
-  ".cursor-plugin/plugin.json": { ...identity, author: { name: author.name, email: author.email }, displayName: ui.displayName, logo: ui.logo, skills: "./skills/", mcpServers: "./.mcp.json" },
+  ".codex-plugin/plugin.json": { ...identity, interface: ui, skills: `./${claudeDir}/skills/`, mcpServers: "./.mcp.json" },
+  ".cursor-plugin/plugin.json": { ...identity, author: { name: author.name, email: author.email }, displayName: ui.displayName, logo: ui.logo, skills: `./${claudeDir}/skills/`, mcpServers: "./.mcp.json" },
   ".mcp.json": mcp,
   "mcp.json": {
     $schema: "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
@@ -58,7 +61,7 @@ The \`${name}\` MCP server hands a task to an agent that works in its own cloud
 computer and returns the result: a pull request, a report, files or an answer.
 Work takes minutes: start it with \`create_session\`, then call
 \`wait_for_sessions\` until it settles, and read it with \`get_session\`. The
-workflows in \`skills/\` show how to combine the tools.
+workflows in \`${claudeDir}/skills/\` show how to combine the tools.
 `,
   "llms-install.md": `# Installing Rush
 
@@ -82,6 +85,16 @@ const rendered = new Map<string, string>([
 
 const check = process.argv.includes("--check");
 const stale: string[] = [];
+const copies: [string, string][] = [["LICENSE", `${claudeDir}/LICENSE`], [ui.logo.replace(/^\.\//, ""), `${claudeDir}/.claude-plugin/icon.png`]];
+for (const [from, to] of copies) {
+  if (check) {
+    const [a, b] = await Promise.all([readFile(join(root, from)), readFile(join(root, to)).catch(() => Buffer.alloc(0))]);
+    if (!a.equals(b)) stale.push(to);
+  } else {
+    await mkdir(dirname(join(root, to)), { recursive: true });
+    await copyFile(join(root, from), join(root, to));
+  }
+}
 for (const [path, body] of rendered) {
   const full = join(root, path);
   if (check) {

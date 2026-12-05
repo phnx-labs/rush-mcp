@@ -48,6 +48,6 @@
     "logo": "./assets/logo.png",
     "logoDark": "./assets/logo-dark.png"
   },
-  "skills": "./skills/",
+  "skills": "./plugins/rush-cloud/skills/",
   "mcpServers": "./.mcp.json"
 }

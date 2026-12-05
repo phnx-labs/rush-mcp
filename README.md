@@ -96,4 +96,6 @@ Terms: https://getrush.ai/legal/terms/.
 
 `source/plugin.json` is the one source. `bun scripts/build.ts` writes every
 client's manifest from it; `bun scripts/build.ts --check` fails when one is out
-of date. Edit skills under `skills/` directly.
+of date. Edit skills under `plugins/rush-cloud/skills/` directly. Claude's plugin
+lives in `plugins/rush-cloud/` because Anthropic's directory takes a folder that
+holds only the plugin's own files; Codex and Cursor read the same skills there.

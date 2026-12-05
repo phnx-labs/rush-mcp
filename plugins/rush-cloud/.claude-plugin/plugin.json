@@ -19,7 +19,7 @@
   "license": "MIT",
   "repository": "https://github.com/phnx-labs/rush-mcp",
   "displayName": "Rush",
-  "icon": "./assets/logo.png",
+  "icon": ".claude-plugin/icon.png",
   "documentationUrl": "https://getrush.ai/docs/concepts/mcp-server/",
   "supportUrl": "https://github.com/phnx-labs/rush-mcp/issues",
   "privacyPolicyUrl": "https://getrush.ai/legal/privacy/",
