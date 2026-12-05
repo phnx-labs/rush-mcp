@@ -19,6 +19,6 @@
   "repository": "https://github.com/phnx-labs/rush-mcp",
   "displayName": "Rush",
   "logo": "./assets/logo.png",
-  "skills": "./skills/",
+  "skills": "./plugins/rush-cloud/skills/",
   "mcpServers": "./.mcp.json"
 }

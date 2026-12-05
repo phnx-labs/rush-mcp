@@ -10,7 +10,7 @@
     {
       "name": "rush-cloud",
       "displayName": "Rush",
-      "source": "./",
+      "source": "./plugins/rush-cloud",
       "description": "Hand Rush a task: an agent does the work in its own cloud computer and returns a pull request, a report, files or an answer, with a record of what it did.",
       "category": "development",
       "tags": [
