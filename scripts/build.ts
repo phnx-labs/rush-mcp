@@ -5,7 +5,7 @@ import { dirname, join, resolve } from "node:path";
 
 const root = resolve(import.meta.dir, "..");
 const source = JSON.parse(await readFile(join(root, "source/plugin.json"), "utf8"));
-const { name, plugin, marketplace, version, title, description, summary, url, registryName, repository, author, homepage, documentation, icon, keywords, interface: ui, onboardingSkill } = source;
+const { name, plugin, marketplace, version, title, description, summary, url, registryName, repository, author, homepage, documentation, icon, keywords, interface: ui, onboardingSkill, review } = source;
 
 const identity = { name: plugin, version, description, author, homepage, keywords, license: "MIT", repository };
 const mcp = { mcpServers: { [name]: { type: "http", url } } };
@@ -39,7 +39,7 @@ const files: Record<string, unknown> = {
   "plugin.json": {
     $schema: "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
     ...identity,
-    extensions: { "com.openai": { interface: ui, onboardingSkill } },
+    extensions: { "com.openai": { interface: ui, onboardingSkill, review } },
   },
   "gemini-extension.json": { name: plugin, version, description, contextFileName: "GEMINI.md", mcpServers: { [name]: { httpUrl: url } } },
   "server.json": {
