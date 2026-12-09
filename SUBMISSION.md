@@ -59,5 +59,6 @@ The five positive and three negative cases OpenAI asks for are `review.test_case
 in `source/plugin.json`; edit them there and run `bun scripts/build.ts`. They name
 the reviewer account's test repository, `phnx-canary/textstats`. Each positive case
 passed in a real run through ChatGPT on 2026-12-09, recorded in the demo video at
-`review.demo_recording_url`. Cases 1 to 4 ask for Haiku 4.5, the cheapest Claude on
-Rush's models, so a reviewer's runs cost about $0.07 each.
+`review.demo_recording_url`. Those runs used Rush's default model. Cases 1 to 4 now ask for
+Haiku 4.5, the cheapest Claude on Rush's models, to keep a reviewer's runs cheap;
+case 1 on Haiku 4.5 gave the right answer for $0.07 (default model: $0.18).
