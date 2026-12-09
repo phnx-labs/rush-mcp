@@ -4,13 +4,14 @@ Where the Rush MCP server (`https://api.phoenix.so/mcp`) and this plugin are
 listed, and what each is waiting on. Update a row when its status changes.
 Submission fields and review test cases are in [SUBMISSION.md](SUBMISSION.md).
 
-Last checked: 2026-11-12 (evening: free directories).
+Last checked: 2026-12-09.
 
 ## Live
 
 | Directory | Listing | Notes |
 |---|---|---|
 | Official MCP Registry | [`so.phoenix/rush`](https://registry.modelcontextprotocol.io/v0/servers?search=so.phoenix/rush) | Published from `server.json` with `mcp-publisher login http --domain phoenix.so` (key in the `mcp-registry` secrets bundle; public half at `https://phoenix.so/.well-known/mcp-registry-auth`). Company namespace, product name (owner, 2026-11-12). The old `ai.getrush/rush` 1.0.0 (`api.prix.dev`, API key header) is to be marked deprecated. |
+| Gemini CLI extensions gallery | [`rush-cloud` by @phnx-labs/rush-mcp](https://geminicli.com/extensions/#phnx-labsrush-mcp) | Listed 2026-12-09. The gallery crawls tagged public repos with the `gemini-cli-extension` topic daily; it picked Rush up once release [v1.2.0](https://github.com/phnx-labs/rush-mcp/releases/tag/v1.2.0) existed. A new version needs a new tag. |
 | awesome-codex-plugins (HOL) | [README entry](https://github.com/hashgraph-online/awesome-codex-plugins#readme) | Merged 2026-11-12 in [PR #710](https://github.com/hashgraph-online/awesome-codex-plugins/pull/710) after the logo dropped under their 50 KB icon limit (#13). The listing can be claimed at hol.org/guard/plugins with a GitHub sign-in. |
 
 ## Ready to submit (the repo is public, issues on, as of 2026-11-11)
@@ -44,7 +45,7 @@ Last checked: 2026-11-12 (evening: free directories).
 |---|---|
 | Smithery | Taken over by Arcade; accounts and publishing shut down 2026-10-31, and it now lists a curated set of verified servers (smithery.ai/future). |
 | PulseMCP | Not taking submissions (page updated 2026-09-03); it ingests the official registry. |
-| Gemini CLI gallery, claudemarketplaces.com | No submission: they crawl public repos. The repo has the `gemini-cli-extension` topic and a homepage as of 2026-11-12. |
+| claudemarketplaces.com | No submission: it crawls public repos. |
 | SkillsMP, hesreallyhim/awesome-claude-code | Need 2+ stars, or 100 stars or 14 days of commits. |
 
 ## Checking status
