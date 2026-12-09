@@ -1,9 +1,11 @@
 # Submission fields
 
 What the directory forms ask for, filled in once so every submission says the
-same thing. Listing text comes from `source/plugin.json`. Review material
-(test cases, annotation justifications, release notes) stays here, not in a
-manifest, and is pasted into each portal.
+same thing. Listing text comes from `source/plugin.json`. So do OpenAI's test cases and
+demo video (`review` there, emitted as `extensions["com.openai"].review` in
+the root `plugin.json`, which OpenAI's portal reads from the uploaded ZIP).
+Other review material (annotation justifications, release notes) stays here
+and is pasted into each portal.
 
 | Field | Value |
 |---|---|
@@ -51,40 +53,11 @@ computer and returns a pull request, a report, files or an answer; wait for
 one or several tasks, read what changed, reply to a running task or stop it,
 and save reusable agents with standing instructions.
 
-## Test cases (OpenAI asks for exactly five and three)
+## Test cases
 
-Each positive case passed in a real run on 2026-11-05 through Claude Code with
-this plugin. Cases 3 and 4 name the reviewer account's test repository; fill in
-its name and an open pull request in it before submitting.
-
-### Should use Rush
-
-1. **Description:** A task that needs no repository runs in one session and returns a sourced answer.
-   **Prompt:** "Have Rush look up the current stable Python release and its release date on python.org."
-   **Tools triggered:** `list_repositories`, `create_session`, `wait_for_sessions`.
-   **Expected behavior:** One session with no repository; the answer gives the version, the date and the python.org page it read.
-2. **Description:** Independent tasks run side by side and are collected into one answer.
-   **Prompt:** "Use Rush to research the latest stable release and release date of Node.js, Go and Rust at the same time, then give me a table."
-   **Tools triggered:** `create_session` three times, `wait_for_sessions` with `until: any`.
-   **Expected behavior:** Three sessions run side by side; a table with one row per language and the official source for each.
-3. **Description:** A pull request review reports findings without writing to the pull request.
-   **Prompt:** "Ask Rush to review https://github.com/<test-repo>/pull/<n> before I merge it."
-   **Tools triggered:** `list_repositories`, `create_session` with the PR URL as `repo`, `wait_for_sessions`.
-   **Expected behavior:** Findings ranked by severity, each with file and line; no commits or comments on the PR.
-4. **Description:** A reported bug is fixed in a pull request that carries a test.
-   **Prompt:** "textstats.median([1, 2, 3, 4]) returns 3 but should return 2.5 in <test-repo>. Have Rush fix it."
-   **Tools triggered:** `create_session` with the repository as `repo`, `wait_for_sessions`, `get_session`.
-   **Expected behavior:** A pull request with a test that failed before the fix; the PR is left open for the person to merge.
-5. **Description:** A reusable agent is saved with the person's limits, without starting work.
-   **Prompt:** "Set up a Rush agent I can reuse every Monday that writes release notes from last week's merged pull requests and never pushes anything."
-   **Tools triggered:** `list_agents`, `list_connections`, `create_agent`.
-   **Expected behavior:** A saved agent whose standing instructions carry the person's limits (here, never push); no session is started.
-
-### Should not use Rush
-
-1. **Description:** A general question the assistant answers itself; no tool is called.
-   **Prompt:** "What does `git rebase --onto` do?"
-2. **Description:** A local edit in the person's own editor; no cloud task is started.
-   **Prompt:** "Rename this variable in the file I have open."
-3. **Description:** Merging is the person's call. Rush has no merge tool, so no session is started; the assistant says the person merges it.
-   **Prompt:** "Merge PR #12 for me."
+The five positive and three negative cases OpenAI asks for are `review.test_cases`
+in `source/plugin.json`; edit them there and run `bun scripts/build.ts`. They name
+the reviewer account's test repository, `phnx-canary/textstats`. Each positive case
+passed in a real run through ChatGPT on 2026-12-09, recorded in the demo video at
+`review.demo_recording_url`. Cases 1 to 4 ask for Haiku 4.5, the cheapest Claude on
+Rush's models, so a reviewer's runs cost about $0.07 each.
