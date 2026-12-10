@@ -30,6 +30,10 @@ Last checked: 2026-12-09.
 | Docker MCP registry | [PR #7006](https://github.com/docker/mcp-registry/pull/7006) | Maintainer review. SV Atlas's PR #5531 has waited since 2026-10-09. |
 | mcp.so | [issue #7203](https://github.com/chatmcp/mcpso/issues/7203) | Maintainer response. |
 | Meta Muse connectors | [submission](https://platform.muse.ai/submissions/41656c1a-4b03-437f-9c34-60430e0e2a60/confirmation) | Submitted 2026-12-09 from the Meta account on muqsit@getrush.ai: existing MCP `https://api.phoenix.so/mcp`, no payments. Meta reviews function, security and legal, then lists it in Muse's directory. |
+| LobeHub MCP marketplace | [Rush for agents](https://lobehub.com/mcp/phnx-labs-rush-mcp) | Listed (indexed from GitHub; shows 1.0.0, unvalidated). Checked 2026-12-09. |
+| mcpservers.org (wong2/awesome-mcp-servers) | form | Submitted 2026-12-09 (free tier, remote, OAuth); review within 2 weeks. |
+| jaw9c/awesome-remote-mcp-servers | [PR #3777](https://github.com/jaw9c/awesome-remote-mcp-servers/pull/3777) | Opened 2026-12-09. |
+| punkpeye/awesome-remote-mcp-servers | [PR #2244](https://github.com/punkpeye/awesome-remote-mcp-servers/pull/2244) | Open since 2026-11-24. |
 | Composio toolkit | composio.dev/partnerships/toolkit/instant | Applied 2026-12-09 as a Toolkit Partnership (remote MCP, OAuth with dynamic registration, API key). Composio Instant left unticked. Reply promised in 3 to 5 business days, to contact@phoenix.so. |
 | treg.to catalog | [superdesigndev/treg#2489](https://github.com/superdesigndev/treg/pull/2489) | Opened 2026-12-09 from phnx-labs/treg `vendor/rush`: start, read and cancel a run on the team's own key. Validator and live verify pass. Open questions for maintainers: per-run price, async shape, org id as a path credential. |
 | cursor.directory | [plugin page](https://cursor.directory/plugins/rush-2) (slug `rush` was taken) | Their security agent's scan; hidden until it finishes. No logo uploaded (the form takes a file only). |
