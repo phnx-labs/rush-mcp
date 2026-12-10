@@ -1,0 +1,294 @@
+{
+  "name": "Hand a task to a Rush cloud agent and get the result back",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## Hand a task to a Rush cloud agent\n\nFill in the form with a task. A Rush agent (Claude Code, Codex or OpenCode) does it in its own cloud computer and the form shows its answer, with a link to the full session.\n\n### Setup (2 minutes)\n1. Sign up at [getrush.ai](https://getrush.ai) and create an API key on the console's **Developers** page.\n2. Create a **Header Auth** credential: name `Authorization`, value `Bearer rk_live_...`, and select it in both **Rush** HTTP nodes.\n3. In **Settings**, set `org` to your org: the part after `/o/` in the example requests on the console's **Developers** page.\n4. Activate the workflow and open the form URL.\n\nA new account gets $1 of free runs. Each run is billed by the model tokens and compute it uses.",
+        "height": 420,
+        "width": 420
+      },
+      "id": "a1f0c0de-0000-4000-8000-000000000001",
+      "name": "Sticky Note",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -520,
+        -200
+      ]
+    },
+    {
+      "parameters": {
+        "content": "### Wait for the run\nRush answers at once with the session; the agent works in the background. This loop reads the session every 20 seconds until it reaches an end state: `completed`, `failed`, `needs_review`, `cancelled`, `expired`, or `paused` / `input_required` when the agent is waiting for a reply.",
+        "height": 200,
+        "width": 520,
+        "color": 7
+      },
+      "id": "a1f0c0de-0000-4000-8000-000000000002",
+      "name": "Sticky Note1",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        420,
+        -160
+      ]
+    },
+    {
+      "parameters": {
+        "formTitle": "Hand a task to Rush",
+        "formDescription": "A Rush agent does the task in its own cloud computer and returns its answer.",
+        "formFields": {
+          "values": [
+            {
+              "fieldLabel": "Task",
+              "fieldType": "textarea",
+              "placeholder": "Research the three biggest open-source vector databases and compare their licences in a short table.",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Agent",
+              "fieldType": "dropdown",
+              "fieldOptions": {
+                "values": [
+                  {
+                    "option": "claude"
+                  },
+                  {
+                    "option": "codex"
+                  },
+                  {
+                    "option": "opencode"
+                  }
+                ]
+              },
+              "requiredField": true
+            }
+          ]
+        },
+        "responseMode": "lastNode",
+        "options": {}
+      },
+      "id": "a1f0c0de-0000-4000-8000-000000000003",
+      "name": "Task form",
+      "type": "n8n-nodes-base.formTrigger",
+      "typeVersion": 2.2,
+      "position": [
+        -60,
+        60
+      ],
+      "webhookId": "5d3c4e2a-8f1b-4c6d-9e7a-1b2c3d4e5f60"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "s1",
+              "name": "org",
+              "value": "your-org-slug",
+              "type": "string"
+            },
+            {
+              "id": "s2",
+              "name": "task",
+              "value": "={{ $json.Task }}",
+              "type": "string"
+            },
+            {
+              "id": "s3",
+              "name": "agent",
+              "value": "={{ $json.Agent }}",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "a1f0c0de-0000-4000-8000-000000000004",
+      "name": "Settings",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        160,
+        60
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "=https://api.phoenix.so/o/{{ $json.org }}/sessions",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ agent: $json.agent, input: $json.task }) }}",
+        "options": {}
+      },
+      "id": "a1f0c0de-0000-4000-8000-000000000005",
+      "name": "Rush: start session",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        380,
+        60
+      ]
+    },
+    {
+      "parameters": {
+        "amount": 20
+      },
+      "id": "a1f0c0de-0000-4000-8000-000000000006",
+      "name": "Wait 20 s",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        600,
+        60
+      ],
+      "webhookId": "6e4d5f3b-9a2c-4d7e-8f1b-2c3d4e5f6a71"
+    },
+    {
+      "parameters": {
+        "url": "=https://api.phoenix.so/o/{{ $('Settings').item.json.org }}/sessions/{{ $('Rush: start session').item.json.execution_id }}",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "options": {}
+      },
+      "id": "a1f0c0de-0000-4000-8000-000000000007",
+      "name": "Rush: read session",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        820,
+        60
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "c1",
+              "leftValue": "={{ ['completed','failed','needs_review','cancelled','expired','paused','input_required'].includes($json.status) }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "a1f0c0de-0000-4000-8000-000000000008",
+      "name": "Finished?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        1040,
+        60
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "completion",
+        "completionTitle": "={{ $json.status === 'completed' ? 'Done' : 'Run ended: ' + $json.status }}",
+        "completionMessage": "={{ ($json.result || ($json.error && $json.error.message) || 'No answer was returned.') + '\\n\\nSession: https://cloud.getrush.ai/console/sessions/' + $json.execution_id + (typeof $json.total_cost_usd === 'number' ? '\\nCost: $' + $json.total_cost_usd.toFixed(4) : '') }}",
+        "options": {}
+      },
+      "id": "a1f0c0de-0000-4000-8000-000000000009",
+      "name": "Show the result",
+      "type": "n8n-nodes-base.form",
+      "typeVersion": 1,
+      "position": [
+        1260,
+        40
+      ],
+      "webhookId": "7f5e6a4c-0b3d-4e8f-9a2c-3d4e5f6a7b82"
+    }
+  ],
+  "connections": {
+    "Task form": {
+      "main": [
+        [
+          {
+            "node": "Settings",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Settings": {
+      "main": [
+        [
+          {
+            "node": "Rush: start session",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Rush: start session": {
+      "main": [
+        [
+          {
+            "node": "Wait 20 s",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Wait 20 s": {
+      "main": [
+        [
+          {
+            "node": "Rush: read session",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Rush: read session": {
+      "main": [
+        [
+          {
+            "node": "Finished?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Finished?": {
+      "main": [
+        [
+          {
+            "node": "Show the result",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Wait 20 s",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  }
+}
