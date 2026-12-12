@@ -90,7 +90,7 @@ Last checked: 2026-12-12.
 | jaw9c/awesome-remote-mcp-servers | [PR #3777](https://github.com/jaw9c/awesome-remote-mcp-servers/pull/3777) | Opened 2026-12-10. |
 | tensorchord/Awesome-LLMOps | [PR #1442](https://github.com/tensorchord/Awesome-LLMOps/pull/1442) | Opened 2026-12-12, LLMOps table; DCO passes. |
 | VoltAgent/official-mcp-servers | [PR #218](https://github.com/VoltAgent/official-mcp-servers/pull/218) | Opened 2026-12-12, Emerging and Independent. |
-| e2b-dev/awesome-ai-agents | [PR #2290](https://github.com/e2b-dev/awesome-ai-agents/pull/2290) | Opened 2026-12-12, replaces the retired-app PR #433. Needs the e2b CLA signed (e2b.dev/docs/cla), then a `@cla-bot check` comment. |
+| e2b-dev/awesome-ai-agents | [PR #2290](https://github.com/e2b-dev/awesome-ai-agents/pull/2290) | CLA signed 2026-12-12; the bot passes. Waiting on the maintainer. |
 | pingan8787/awesome-ai-tools | [PR #602](https://github.com/pingan8787/awesome-ai-tools/pull/602) | Opened 2026-12-12, Dev section. |
 | yzfly/Awesome-AGI-Agents | [PR #46](https://github.com/yzfly/Awesome-AGI-Agents/pull/46) | Opened 2026-12-12, Agents 开发平台 table. |
 | Kilo Code marketplace | [Kilo-Org/kilo-marketplace#1105](https://github.com/Kilo-Org/kilo-marketplace/pull/1105) | Opened 2026-12-12: `mcps/rush/MCP.yaml`, remote OAuth. Their review bot recommends merge. |
