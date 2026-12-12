@@ -1,10 +1,32 @@
 # Directory listings
 
-Where the Rush MCP server (`https://api.phoenix.so/mcp`) and this plugin are
-listed, and what each is waiting on. Update a row when its status changes.
-Submission fields and review test cases are in [SUBMISSION.md](SUBMISSION.md).
+The one page that tracks where Rush is listed: every directory, marketplace,
+registry and automation platform, what was submitted there, and what each is
+waiting on. Update a row when its status changes. Submission fields and review
+test cases are in [SUBMISSION.md](SUBMISSION.md).
 
 Last checked: 2026-12-12.
+
+## What we list
+
+| Piece | What it is | Where it lives |
+|---|---|---|
+| MCP server | `https://api.phoenix.so/mcp`, streamable HTTP, OAuth with dynamic client registration or a Rush API key. 20 tools: `create_session`, `get_session`, `wait_for_sessions`, `list_sessions`, `send_session_message`, `cancel_session`, `list_session_events`, `get_session_changes`, `get_session_artifact`, `list_agents`, `get_agent`, `create_agent`, `update_agent`, `create_project`, `list_projects`, `get_project`, `list_models`, `list_connections`, `connect_account`, `list_repositories` | rush/api; tool list at `https://api.phoenix.so/.well-known/mcp/server-card.json` |
+| Plugin | The MCP server plus six skills, packaged for Claude Code, Codex, Cursor and Gemini CLI | this repo: `plugins/rush-cloud`, `.claude-plugin`, `.codex-plugin`, `.cursor-plugin`, `gemini-extension.json` |
+| Skills | `get-started`, `hand-off-a-task`, `fix-a-bug`, `review-a-pr`, `run-in-parallel`, `save-an-agent` | `plugins/rush-cloud/skills/` |
+| Registry entry | `so.phoenix/rush` in the official MCP Registry | `server.json` |
+| n8n node | `n8n-nodes-rush` on npm, published from GitHub Actions with provenance | [phnx-labs/n8n-nodes-rush](https://github.com/phnx-labs/n8n-nodes-rush) |
+| Zapier app | Built from the MCP server | developer.zapier.com app 252857 |
+
+## At a glance
+
+| Status | Count | Section |
+|---|---|---|
+| Live | 11 | [Live](#live) |
+| Agent apps and automation platforms, in review or waiting | 12 | [Agent apps and automation platforms](#agent-apps-and-automation-platforms) |
+| Directory PRs and forms in review | 34 | [In review](#in-review) |
+| Started, not finished | 3 | [Started, not finished](#started-not-finished) |
+| Not submitted, with the reason | 10 | [Not submitted](#not-submitted) |
 
 ## Live
 
@@ -17,31 +39,39 @@ Last checked: 2026-12-12.
 | awesome-codex-plugins (HOL) | [README entry](https://github.com/hashgraph-online/awesome-codex-plugins#readme) | Merged 2026-11-12 in [PR #710](https://github.com/hashgraph-online/awesome-codex-plugins/pull/710) after the logo dropped under their 50 KB icon limit (#13). The listing can be claimed at hol.org/guard/plugins with a GitHub sign-in. |
 | SkillsMP | [phnx-labs/rush-mcp skills](https://skillsmp.com/creators/phnx-labs/rush-mcp/plugins-rush-cloud-skills-get-started) | Indexes public GitHub on its own; its API listed all six skills on 2026-12-12 with 0 stars, so the 2-star rule no longer applies. |
 | agentskill.sh | [@phnx-labs](https://agentskill.sh/@phnx-labs) | Imported 2026-12-12 from the repo URL at agentskill.sh/submit: 6 skills found, 6 imported. It syncs daily. Connecting GitHub there adds a verified badge (not done). |
+| LobeHub | [phnx-labs-rush-mcp](https://lobehub.com/mcp/phnx-labs-rush-mcp) | Listed 2026-12-09 from the public repo. |
+| n8n template library | [Run cloud coding tasks with Rush agents from an n8n form](https://n8n.io/workflows/24696) | Submitted 2026-12-10, approved 2026-12-11. |
+| Sagargupta16/awesome-mcp-servers | [PR #1004](https://github.com/Sagargupta16/awesome-mcp-servers/pull/1004) | Merged 2026-12-12 after the star. |
+| TensorBlock/awesome-mcp-servers | [PR #9271](https://github.com/TensorBlock/awesome-mcp-servers/pull/9271) | Merged 2026-12-12 into `docs/code-execution.md`; profile https://tensorblock.co/mcp/servers/getrush-ai-docs-concepts-mcp-server-4df8b35b once their deploy runs. |
 
-## Ready to submit (the repo is public, issues on, as of 2026-11-11)
+## Agent apps and automation platforms
 
-| Directory | Where | Waiting on |
+| Platform | Submitted | Status, and what it waits on |
 |---|---|---|
-| Claude connectors directory | claude.ai/directory/manage, "MCP connector" | A reviewer account with finished tasks and credit. |
-| Claude plugin directory | claude.ai/directory/manage, "Plugin bundle" | This repo public. |
-| OpenAI (ChatGPT apps and Codex plugins) | platform.openai.com, apps submission | Verified OpenAI org, the challenge token served at `https://api.phoenix.so/.well-known/openai-apps-challenge`, a demo video, a reviewer account with no email or SMS code. |
+| Claude connectors directory | claude.ai/directory/manage, MCP connector, 2026-12-06 | In review, no reviewer feedback as of 2026-12-11. |
+| Claude plugin directory | claude.ai/directory/manage, plugin bundle, 2026-12-07 | Needs changes: the scan refused the name "Rush" as confusable with another publisher (mcprush). Appeal CASE-9D8FF313 sent 2026-12-07, no answer yet. The next scan reads 1.2.1 from main. |
+| OpenAI (ChatGPT apps and Codex plugins) | platform.openai.com/plugins, 2026-12-09 | Rush 1.2.0 in review, with test cases and a demo video ([PR #19](https://github.com/phnx-labs/rush-mcp/pull/19)). |
+| Cursor Marketplace | cursor.com/marketplace/publish, 2026-12-08 | No reply as of 2026-12-12; no page at cursor.com/marketplace/rush. Questions go to marketplace-publishing@cursor.com. |
+| Grok marketplace (Grok Bot and Cursor) | grok.com/marketplace/submit-a-plugin | Submitted 2026-12-09; not in the plugin marketplace as of 2026-12-12. |
+| Meta Muse | platform.muse.ai, 2026-12-09 | Submitted: "We'll review Rush and get in touch." |
+| Zapier | [developer.zapier.com app 252857](https://developer.zapier.com/app/252857/publishing) | Version 1.1.0 submitted for review 2026-12-12 ("Version 1.1.0 went pending") after 3 users had live Classic Zaps. Next Gen (AI-built) Zaps did not count toward the 3. Zapier replies by email within about a week. |
+| Composio toolkit | composio.dev/partnerships/toolkit/instant | Applied 2026-12-09 as a Toolkit Partnership (remote MCP, OAuth with dynamic registration, API key). Composio Instant left unticked. Reply promised in 3 to 5 business days, to contact@phoenix.so. |
+| n8n verified community node | creators.n8n.io → Submit node package | `n8n-nodes-rush` 0.1.1 is on npm with provenance (publish.yml run 48950277845). The submission ends with a one-time token n8n emails to contact@phoenix.so, valid 15 minutes; the 2026-12-12 tokens expired before they were entered, so it needs one more submit and confirm. |
+| n8n Tech Partner (in-app MCP registry) | n8n partner form, 2026-12-09 | Application received; n8n said 5 business days. |
+| Activepieces piece | [activepieces/activepieces#18232](https://github.com/activepieces/activepieces/pull/18232) | Open; needs the Activepieces CLA signed (owner's call). |
+| Gumloop | help-form integration request, 2026-12-09 | No public listing path; ticket filed. |
 
 ## In review
 
 | Directory | Submitted | Waiting on |
 |---|---|---|
-| Cursor Marketplace | cursor.com/marketplace/publish, 2026-12-08 | No reply as of 2026-12-12; no page at cursor.com/marketplace/rush. Questions go to marketplace-publishing@cursor.com. |
 | Docker MCP registry | [PR #7006](https://github.com/docker/mcp-registry/pull/7006) | Maintainer review. SV Atlas's PR #5531 has waited since 2026-10-09. |
 | mcp.so | [issue #7203](https://github.com/chatmcp/mcpso/issues/7203) | Maintainer response. |
-| Composio toolkit | composio.dev/partnerships/toolkit/instant | Applied 2026-12-09 as a Toolkit Partnership (remote MCP, OAuth with dynamic registration, API key). Composio Instant left unticked. Reply promised in 3 to 5 business days, to contact@phoenix.so. |
 | treg.to catalog | [superdesigndev/treg#2489](https://github.com/superdesigndev/treg/pull/2489) | Opened 2026-12-09 from phnx-labs/treg `vendor/rush`: start, read and cancel a run on the team's own key. Validator and live verify pass. Open questions for maintainers: per-run price, async shape, org id as a path credential. |
 | GitHub MCP Registry (github.com/mcp) | Nominated 2026-12-08 by email to partnerships@github.com, support request 181043 | GitHub replied 2026-12-10: its automation reads the repository from the official registry entry, which had none. `server.json` names it from 1.2.1; publish 1.2.1 to the official registry, then reply on the request so GitHub re-runs the review. |
 | Cline MCP marketplace | [cline/mcp-marketplace#4642](https://github.com/cline/mcp-marketplace/issues/4642) | Filed 2026-12-09 with `assets/logo-400.png`. Cline CLI 3.0.76 set the server up from `llms-install.md` (correct `cline_mcp_settings.json`, loaded as `streamableHttp`, waiting on OAuth); the browser sign-in was not done headlessly. |
 | OpenCode ecosystem page | [anomalyco/opencode#69559](https://github.com/anomalyco/opencode/pull/69559) | Opened 2026-12-09: one row in the V1 docs Projects table. The current docs have no ecosystem page. Open additions there are often closed by an automated cleanup; the last one merged was 2026-10-05. |
-| Zapier | [developer.zapier.com app 252857](https://developer.zapier.com/app/252857/publishing) | Version 1.1.0 submitted for review 2026-12-12 ("Version 1.1.0 went pending") after 3 users had live Classic Zaps. Next Gen (AI-built) Zaps did not count toward the 3. Zapier replies by email within about a week. |
-| Sagargupta16/awesome-mcp-servers | [PR #1004](https://github.com/Sagargupta16/awesome-mcp-servers/pull/1004) | **Listed.** Merged 2026-12-12 after the star. |
 | toolsdk-ai/toolsdk-mcp-registry | [PR #2050](https://github.com/toolsdk-ai/toolsdk-mcp-registry/pull/2050) | Opened 2026-12-12 after the star: `packages/coding-agents/rush.json`, remote OAuth. Schema check passes. |
-| TensorBlock/awesome-mcp-servers | [PR #9271](https://github.com/TensorBlock/awesome-mcp-servers/pull/9271) | **Listed.** Merged 2026-12-12 into `docs/code-execution.md`; profile https://tensorblock.co/mcp/servers/getrush-ai-docs-concepts-mcp-server-4df8b35b once their deploy runs. |
 | MobinX/awesome-mcp-list | [PR #1938](https://github.com/MobinX/awesome-mcp-list/pull/1938) | Opened 2026-12-12. The list asks for the server's source repository; this repo holds the manifests, so it may be closed. |
 | YuzeHao2023/Awesome-MCP-Servers | [PR #1317](https://github.com/YuzeHao2023/Awesome-MCP-Servers/pull/1317) | Opened 2026-12-12. Few outside PRs merge there. |
 | ai-boost/awesome-harness-engineering | [PR #672](https://github.com/ai-boost/awesome-harness-engineering/pull/672) | Opened 2026-12-12. |
@@ -54,7 +84,6 @@ Last checked: 2026-12-12.
 | acvnace/awesome-vibe-coding-resources | [PR #442](https://github.com/acvnace/awesome-vibe-coding-resources/pull/442) | Opened 2026-12-12. Repo starred 2026-12-12; waiting on the maintainer. |
 | punkpeye/awesome-remote-mcp-servers | [PR #2244](https://github.com/punkpeye/awesome-remote-mcp-servers/pull/2244) | Entry points at the `so.phoenix/rush` Glama connector (2026-12-11). Merges once getrush.ai links that connector (phnx-labs/agents#7484). |
 | jaw9c/awesome-remote-mcp-servers | [PR #3777](https://github.com/jaw9c/awesome-remote-mcp-servers/pull/3777) | Opened 2026-12-10. |
-| Grok marketplace (Grok Bot and Cursor) | grok.com/marketplace/submit-a-plugin | Submitted 2026-12-09; not in the plugin marketplace as of 2026-12-12. |
 | tensorchord/Awesome-LLMOps | [PR #1442](https://github.com/tensorchord/Awesome-LLMOps/pull/1442) | Opened 2026-12-12, LLMOps table; DCO passes. |
 | VoltAgent/official-mcp-servers | [PR #218](https://github.com/VoltAgent/official-mcp-servers/pull/218) | Opened 2026-12-12, Emerging and Independent. |
 | e2b-dev/awesome-ai-agents | [PR #2290](https://github.com/e2b-dev/awesome-ai-agents/pull/2290) | Opened 2026-12-12, replaces the retired-app PR #433. Needs the e2b CLA signed (e2b.dev/docs/cla), then a `@cla-bot check` comment. |
