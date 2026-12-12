@@ -76,6 +76,8 @@ Last checked: 2026-12-12.
 | OpenCode ecosystem page | [anomalyco/opencode#69559](https://github.com/anomalyco/opencode/pull/69559) | Opened 2026-12-09: one row in the V1 docs Projects table. The current docs have no ecosystem page. Open additions there are often closed by an automated cleanup; the last one merged was 2026-10-05. |
 | toolsdk-ai/toolsdk-mcp-registry | [PR #2050](https://github.com/toolsdk-ai/toolsdk-mcp-registry/pull/2050) | Opened 2026-12-12 after the star: `packages/coding-agents/rush.json`, remote OAuth. Schema check passes. |
 | mcpHQ/awesome-mcp-servers (mcphq.org) | [PR #1520](https://github.com/mcpHQ/awesome-mcp-servers/pull/1520) | Opened 2026-12-12: `data/servers.json`, AI, Agents, and Memory, remote OAuth. |
+| yzfly/Awesome-MCP-ZH | [PR #1521](https://github.com/yzfly/Awesome-MCP-ZH/pull/1521) | Opened 2026-12-12: one row in 💻 开发与代码执行, Chinese description, hosted endpoint. (#1520 closed: based on an older README.) |
+| jamesmurdza/awesome-ai-devtools | [PR #1679](https://github.com/jamesmurdza/awesome-ai-devtools/pull/1679) | Opened 2026-12-12 in Web-Based Tools → Coding Agents. Slow maintainer: our agents-cli PR #938 has waited since 2026-08-06. |
 | MobinX/awesome-mcp-list | [PR #1938](https://github.com/MobinX/awesome-mcp-list/pull/1938) | Opened 2026-12-12. The list asks for the server's source repository; this repo holds the manifests, so it may be closed. |
 | YuzeHao2023/Awesome-MCP-Servers | [PR #1317](https://github.com/YuzeHao2023/Awesome-MCP-Servers/pull/1317) | Opened 2026-12-12. Few outside PRs merge there. |
 | ai-boost/awesome-harness-engineering | [PR #672](https://github.com/ai-boost/awesome-harness-engineering/pull/672) | Declined 2026-12-12: they list only open-source projects or engineering articles. |
@@ -124,6 +126,7 @@ Last checked: 2026-12-12.
 | Tessl Registry, Skills Directory (skillsdirectory.com), LobeHub Skills | Each needs an account sign-up that accepts its terms (owner's call). Tessl runs evals and shows a quality score. |
 | heilcheng/awesome-agent-skills, VoltAgent/awesome-agent-skills | heilcheng needs 20+ stars and a repo older than 14 days; VoltAgent takes no brand-new skills. Revisit once skills.sh shows installs. |
 | Jenqyang/Awesome-AI-Agents, slavakurilyak/awesome-ai-agents | Checked 2026-12-12. Jenqyang rejects an open-source wrapper whose value is a hosted service; slavakurilyak needs the product's own public repository, and an integration alone does not qualify. |
+| ever-works/awesome-mcp-servers, appcypher/awesome-mcp-servers | Checked 2026-12-12: neither has merged a pull request recently. |
 
 ## Checking status
 
