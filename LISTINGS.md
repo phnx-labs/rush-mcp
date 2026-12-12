@@ -74,7 +74,7 @@ Last checked: 2026-12-12.
 | toolsdk-ai/toolsdk-mcp-registry | [PR #2050](https://github.com/toolsdk-ai/toolsdk-mcp-registry/pull/2050) | Opened 2026-12-12 after the star: `packages/coding-agents/rush.json`, remote OAuth. Schema check passes. |
 | MobinX/awesome-mcp-list | [PR #1938](https://github.com/MobinX/awesome-mcp-list/pull/1938) | Opened 2026-12-12. The list asks for the server's source repository; this repo holds the manifests, so it may be closed. |
 | YuzeHao2023/Awesome-MCP-Servers | [PR #1317](https://github.com/YuzeHao2023/Awesome-MCP-Servers/pull/1317) | Opened 2026-12-12. Few outside PRs merge there. |
-| ai-boost/awesome-harness-engineering | [PR #672](https://github.com/ai-boost/awesome-harness-engineering/pull/672) | Opened 2026-12-12. |
+| ai-boost/awesome-harness-engineering | [PR #672](https://github.com/ai-boost/awesome-harness-engineering/pull/672) | Declined 2026-12-12: they list only open-source projects or engineering articles. |
 | ai-for-developers/awesome-ai-coding-tools | [PR #1729](https://github.com/ai-for-developers/awesome-ai-coding-tools/pull/1729) | Opened 2026-12-12, Coding Agents. |
 | BehiSecc/awesome-claude-skills | [PR #2043](https://github.com/BehiSecc/awesome-claude-skills/pull/2043) | Opened 2026-12-12. |
 | karanb192/awesome-claude-skills | [PR #1002](https://github.com/karanb192/awesome-claude-skills/pull/1002) | Opened 2026-12-12. |
