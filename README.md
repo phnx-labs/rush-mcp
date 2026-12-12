@@ -1,5 +1,7 @@
 # Rush for agents
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/getrush-ai-docs-concepts-mcp-server-4df8b35b/badge.svg)](https://www.tensorblock.co/mcp/servers/getrush-ai-docs-concepts-mcp-server-4df8b35b)
+
 Hand Rush a task from your assistant: an agent does the work in its own cloud
 computer and returns a pull request, a report, files or an answer, with a
 record of every step. Rush is a hosted MCP server at
