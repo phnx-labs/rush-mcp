@@ -3,8 +3,12 @@
   "name": "so.phoenix/rush",
   "title": "Rush",
   "description": "Hand Rush a task: a cloud agent does the work and returns a PR, report, files or answer.",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "websiteUrl": "https://getrush.ai/docs/concepts/mcp-server/",
+  "repository": {
+    "url": "https://github.com/phnx-labs/rush-mcp",
+    "source": "github"
+  },
   "icons": [
     {
       "src": "https://getrush.ai/brand/phoenix-logo.png",
