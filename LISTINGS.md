@@ -37,7 +37,8 @@ Last checked: 2026-12-12.
 | Cline MCP marketplace | [cline/mcp-marketplace#4642](https://github.com/cline/mcp-marketplace/issues/4642) | Filed 2026-12-09 with `assets/logo-400.png`. Cline CLI 3.0.76 set the server up from `llms-install.md` (correct `cline_mcp_settings.json`, loaded as `streamableHttp`, waiting on OAuth); the browser sign-in was not done headlessly. |
 | OpenCode ecosystem page | [anomalyco/opencode#69559](https://github.com/anomalyco/opencode/pull/69559) | Opened 2026-12-09: one row in the V1 docs Projects table. The current docs have no ecosystem page. Open additions there are often closed by an automated cleanup; the last one merged was 2026-10-05. |
 | Zapier | [developer.zapier.com app 252857](https://developer.zapier.com/app/252857/publishing) | Version 1.1.0 submitted for review 2026-12-12 ("Version 1.1.0 went pending") after 3 users had live Classic Zaps. Next Gen (AI-built) Zaps did not count toward the 3. Zapier replies by email within about a week. |
-| Sagargupta16/awesome-mcp-servers | [PR #1004](https://github.com/Sagargupta16/awesome-mcp-servers/pull/1004) | Opened 2026-12-12; CI passes. Merges automatically once the PR author stars the repo. |
+| Sagargupta16/awesome-mcp-servers | [PR #1004](https://github.com/Sagargupta16/awesome-mcp-servers/pull/1004) | **Listed.** Merged 2026-12-12 after the star. |
+| toolsdk-ai/toolsdk-mcp-registry | [PR #2050](https://github.com/toolsdk-ai/toolsdk-mcp-registry/pull/2050) | Opened 2026-12-12 after the star: `packages/coding-agents/rush.json`, remote OAuth. Schema check passes. |
 | TensorBlock/awesome-mcp-servers | [PR #9271](https://github.com/TensorBlock/awesome-mcp-servers/pull/9271) | **Listed.** Merged 2026-12-12 into `docs/code-execution.md`; profile https://tensorblock.co/mcp/servers/getrush-ai-docs-concepts-mcp-server-4df8b35b once their deploy runs. |
 | MobinX/awesome-mcp-list | [PR #1938](https://github.com/MobinX/awesome-mcp-list/pull/1938) | Opened 2026-12-12. The list asks for the server's source repository; this repo holds the manifests, so it may be closed. |
 | YuzeHao2023/Awesome-MCP-Servers | [PR #1317](https://github.com/YuzeHao2023/Awesome-MCP-Servers/pull/1317) | Opened 2026-12-12. Few outside PRs merge there. |
@@ -46,9 +47,9 @@ Last checked: 2026-12-12.
 | BehiSecc/awesome-claude-skills | [PR #2043](https://github.com/BehiSecc/awesome-claude-skills/pull/2043) | Opened 2026-12-12. |
 | karanb192/awesome-claude-skills | [PR #1002](https://github.com/karanb192/awesome-claude-skills/pull/1002) | Opened 2026-12-12. |
 | composio-community/awesome-claude-plugins | [PR #1000](https://github.com/composio-community/awesome-claude-plugins/pull/1000) | Opened 2026-12-12. |
-| Piebald-AI/awesome-gemini-cli-extensions | [PR #231](https://github.com/Piebald-AI/awesome-gemini-cli-extensions/pull/231) | Opened 2026-12-12. Merges only once the PR author stars the repo. |
-| Piebald-AI/awesome-gemini-cli | [PR #531](https://github.com/Piebald-AI/awesome-gemini-cli/pull/531) | Opened 2026-12-12. Merges only once the PR author stars the repo. |
-| acvnace/awesome-vibe-coding-resources | [PR #442](https://github.com/acvnace/awesome-vibe-coding-resources/pull/442) | Opened 2026-12-12. Merges only once the PR author stars the repo. |
+| Piebald-AI/awesome-gemini-cli-extensions | [PR #231](https://github.com/Piebald-AI/awesome-gemini-cli-extensions/pull/231) | Opened 2026-12-12. Repo starred 2026-12-12; waiting on the maintainer. |
+| Piebald-AI/awesome-gemini-cli | [PR #531](https://github.com/Piebald-AI/awesome-gemini-cli/pull/531) | Opened 2026-12-12. Repo starred 2026-12-12; waiting on the maintainer. |
+| acvnace/awesome-vibe-coding-resources | [PR #442](https://github.com/acvnace/awesome-vibe-coding-resources/pull/442) | Opened 2026-12-12. Repo starred 2026-12-12; waiting on the maintainer. |
 | punkpeye/awesome-remote-mcp-servers | [PR #2244](https://github.com/punkpeye/awesome-remote-mcp-servers/pull/2244) | Entry points at the `so.phoenix/rush` Glama connector (2026-12-11). Merges once getrush.ai links that connector (phnx-labs/agents#7484). |
 | jaw9c/awesome-remote-mcp-servers | [PR #3777](https://github.com/jaw9c/awesome-remote-mcp-servers/pull/3777) | Opened 2026-12-10. |
 | Grok marketplace (Grok Bot and Cursor) | grok.com/marketplace/submit-a-plugin | Submitted 2026-12-09; not in the plugin marketplace as of 2026-12-12. |
