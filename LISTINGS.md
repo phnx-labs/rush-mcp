@@ -15,6 +15,8 @@ Last checked: 2026-12-12.
 | cursor.directory | [plugin page](https://cursor.directory/plugins/rush-2) (slug `rush` was taken) | Public as of 2026-12-09; cursor.directory now redirects to grok-build.directory. The page lists the MCP server and the six skills. Its MCP submit path (`/mcp/new`) redirects to the plugin form, so there is no separate MCP entry. No logo (the form takes a file only). |
 | mcpservers.org | [`phnx-labs/rush-mcp`](https://mcpservers.org/servers/phnx-labs/rush-mcp) and [`getrush-ai-docs-concepts-mcp-server`](https://mcpservers.org/servers/getrush-ai-docs-concepts-mcp-server) | Free listings, links `rel=nofollow`. Premium ($39 one-time, not bought) adds an official badge, search priority, review within 24 hours and a dofollow link. |
 | awesome-codex-plugins (HOL) | [README entry](https://github.com/hashgraph-online/awesome-codex-plugins#readme) | Merged 2026-11-12 in [PR #710](https://github.com/hashgraph-online/awesome-codex-plugins/pull/710) after the logo dropped under their 50 KB icon limit (#13). The listing can be claimed at hol.org/guard/plugins with a GitHub sign-in. |
+| SkillsMP | [phnx-labs/rush-mcp skills](https://skillsmp.com/creators/phnx-labs/rush-mcp/plugins-rush-cloud-skills-get-started) | Indexes public GitHub on its own; its API listed all six skills on 2026-12-12 with 0 stars, so the 2-star rule no longer applies. |
+| agentskill.sh | [@phnx-labs](https://agentskill.sh/@phnx-labs) | Imported 2026-12-12 from the repo URL at agentskill.sh/submit: 6 skills found, 6 imported. It syncs daily. Connecting GitHub there adds a verified badge (not done). |
 
 ## Ready to submit (the repo is public, issues on, as of 2026-11-11)
 
@@ -63,6 +65,11 @@ Last checked: 2026-12-12.
 | 5ire (mcpsvr.com) | [nanbingxyz/mcpsvr#187](https://github.com/nanbingxyz/mcpsvr/pull/187) | Opened 2026-12-12: `servers/rush.json` through `mcp-remote`. |
 | mcphub.nvim registry | [ravitemer/mcp-registry#135](https://github.com/ravitemer/mcp-registry/pull/135) | Opened 2026-12-12: `servers/rush.yaml`. |
 | Obot MCP catalog | [obot-platform/mcp-catalog#1775](https://github.com/obot-platform/mcp-catalog/pull/1775) | Opened 2026-12-12: `remotes/rush.yaml` with the 20 tools from the server card. |
+| Raycast MCP Registry extension | [raycast/extensions#34965](https://github.com/raycast/extensions/pull/34965) | Opened 2026-12-12: an `OFFICIAL_ENTRIES` row with `remoteUrl: https://api.phoenix.so/mcp` and a CHANGELOG line. Not built locally (no macOS Raycast); their CI builds it. |
+| claude-code-templates (aitmpl.com) | [davila7/claude-code-templates#2049](https://github.com/davila7/claude-code-templates/pull/2049) | Opened 2026-12-12: `cli-tool/components/mcps/devtools/rush.json`, remote `http`. |
+| mcp.directory | mcp.directory/submit and /submit-skill | Submitted 2026-12-12: the repo as a server, and `hand-off-a-task` as a skill. Review promised within 24 hours, by email to contact@phoenix.so. |
+| claude-plugins.dev | [Kamalnrf/claude-plugins#155](https://github.com/Kamalnrf/claude-plugins/issues/155) | Its crawler had not indexed the repo after a month; asked for indexing 2026-12-12. buildwithclaude.com reads similar data, so recheck it after. |
+| skills.sh | [search](https://skills.sh/api/search?q=phnx-labs) | Ranks by skills CLI install telemetry; no form. `npx skills add phnx-labs/rush-mcp` was run 2026-12-12 (all six installed). Shows once the install count is picked up. |
 
 ## Started, not finished
 
@@ -79,12 +86,13 @@ Last checked: 2026-12-12.
 | Goose extensions directory | Closed to new entries: authors publish to the official MCP Registry, where Rush already is. |
 | Smithery | Taken over by Arcade; accounts and publishing shut down 2026-10-31, and it now lists a curated set of verified servers (smithery.ai/future). |
 | PulseMCP | Not taking submissions (page updated 2026-09-03); it ingests the official registry. |
-| claudemarketplaces.com | No submission: it crawls public repos. |
+| claudemarketplaces.com | No submission: it crawls public repos (not found there 2026-12-12). A hand review costs $9, no refunds; owner's call. |
 | MCP Market (mcpmarket.com) | Paid only, checked 2026-12-09: $29 one-time for a GitHub repo, $69 one-time for a remote MCP; the form has no free option. Not listed. |
 | punkpeye/awesome-mcp-servers | Its CONTRIBUTING scopes it to servers you install and run yourself and sends remote-only servers to awesome-remote-mcp-servers (above). |
 | T3 Code | No directory. MCP servers are added by hand in Settings → Tools or `~/.t3/userdata/settings.json`, or copied from the agents' own configs ([docs/user/tools.md](https://github.com/pingdotgg/t3code/blob/main/docs/user/tools.md)). |
-| SkillsMP | Needs 2+ stars. |
 | hesreallyhim/awesome-claude-code | Eligible since this repo is over 14 days old with recent commits, but its CONTRIBUTING requires recommendations "created by human beings": the owner files its issue form. |
+| Tessl Registry, Skills Directory (skillsdirectory.com), LobeHub Skills | Each needs an account sign-up that accepts its terms (owner's call). Tessl runs evals and shows a quality score. |
+| heilcheng/awesome-agent-skills, VoltAgent/awesome-agent-skills | heilcheng needs 20+ stars and a repo older than 14 days; VoltAgent takes no brand-new skills. Revisit once skills.sh shows installs. |
 
 ## Checking status
 
