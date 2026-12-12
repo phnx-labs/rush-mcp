@@ -72,6 +72,7 @@ Last checked: 2026-12-12.
 | Cline MCP marketplace | [cline/mcp-marketplace#4642](https://github.com/cline/mcp-marketplace/issues/4642) | Filed 2026-12-09 with `assets/logo-400.png`. Cline CLI 3.0.76 set the server up from `llms-install.md` (correct `cline_mcp_settings.json`, loaded as `streamableHttp`, waiting on OAuth); the browser sign-in was not done headlessly. |
 | OpenCode ecosystem page | [anomalyco/opencode#69559](https://github.com/anomalyco/opencode/pull/69559) | Opened 2026-12-09: one row in the V1 docs Projects table. The current docs have no ecosystem page. Open additions there are often closed by an automated cleanup; the last one merged was 2026-10-05. |
 | toolsdk-ai/toolsdk-mcp-registry | [PR #2050](https://github.com/toolsdk-ai/toolsdk-mcp-registry/pull/2050) | Opened 2026-12-12 after the star: `packages/coding-agents/rush.json`, remote OAuth. Schema check passes. |
+| mcpHQ/awesome-mcp-servers (mcphq.org) | [PR #1520](https://github.com/mcpHQ/awesome-mcp-servers/pull/1520) | Opened 2026-12-12: `data/servers.json`, AI, Agents, and Memory, remote OAuth. |
 | MobinX/awesome-mcp-list | [PR #1938](https://github.com/MobinX/awesome-mcp-list/pull/1938) | Opened 2026-12-12. The list asks for the server's source repository; this repo holds the manifests, so it may be closed. |
 | YuzeHao2023/Awesome-MCP-Servers | [PR #1317](https://github.com/YuzeHao2023/Awesome-MCP-Servers/pull/1317) | Opened 2026-12-12. Few outside PRs merge there. |
 | ai-boost/awesome-harness-engineering | [PR #672](https://github.com/ai-boost/awesome-harness-engineering/pull/672) | Declined 2026-12-12: they list only open-source projects or engineering articles. |
@@ -122,6 +123,7 @@ Last checked: 2026-12-12.
 | hesreallyhim/awesome-claude-code | Eligible since this repo is over 14 days old with recent commits, but its CONTRIBUTING requires recommendations "created by human beings": the owner files its issue form. |
 | Tessl Registry, Skills Directory (skillsdirectory.com), LobeHub Skills | Each needs an account sign-up that accepts its terms (owner's call). Tessl runs evals and shows a quality score. |
 | heilcheng/awesome-agent-skills, VoltAgent/awesome-agent-skills | heilcheng needs 20+ stars and a repo older than 14 days; VoltAgent takes no brand-new skills. Revisit once skills.sh shows installs. |
+| Jenqyang/Awesome-AI-Agents, slavakurilyak/awesome-ai-agents | Checked 2026-12-12. Jenqyang rejects an open-source wrapper whose value is a hosted service; slavakurilyak needs the product's own public repository, and an integration alone does not qualify. |
 
 ## Checking status
 
