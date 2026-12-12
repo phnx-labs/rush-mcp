@@ -58,6 +58,10 @@ Last checked: 2026-12-12.
 | pingan8787/awesome-ai-tools | [PR #602](https://github.com/pingan8787/awesome-ai-tools/pull/602) | Opened 2026-12-12, Dev section. |
 | yzfly/Awesome-AGI-Agents | [PR #46](https://github.com/yzfly/Awesome-AGI-Agents/pull/46) | Opened 2026-12-12, Agents 开发平台 table. |
 | JSONbored/awesome-claude (HeyClaude) | [PR #6116](https://github.com/JSONbored/awesome-claude/pull/6116) | Opened 2026-12-12, `content/mcp/rush-mcp.mdx`. |
+| Kilo Code marketplace | [Kilo-Org/kilo-marketplace#1105](https://github.com/Kilo-Org/kilo-marketplace/pull/1105) | Opened 2026-12-12: `mcps/rush/MCP.yaml`, remote OAuth. Their review bot recommends merge. |
+| 5ire (mcpsvr.com) | [nanbingxyz/mcpsvr#187](https://github.com/nanbingxyz/mcpsvr/pull/187) | Opened 2026-12-12: `servers/rush.json` through `mcp-remote`. |
+| mcphub.nvim registry | [ravitemer/mcp-registry#135](https://github.com/ravitemer/mcp-registry/pull/135) | Opened 2026-12-12: `servers/rush.yaml`. |
+| Obot MCP catalog | [obot-platform/mcp-catalog#1775](https://github.com/obot-platform/mcp-catalog/pull/1775) | Opened 2026-12-12: `remotes/rush.yaml` with the 20 tools from the server card. |
 
 ## Started, not finished
 
@@ -71,6 +75,7 @@ Last checked: 2026-12-12.
 
 | Directory | Why |
 |---|---|
+| Goose extensions directory | Closed to new entries: authors publish to the official MCP Registry, where Rush already is. |
 | Smithery | Taken over by Arcade; accounts and publishing shut down 2026-10-31, and it now lists a curated set of verified servers (smithery.ai/future). |
 | PulseMCP | Not taking submissions (page updated 2026-09-03); it ingests the official registry. |
 | claudemarketplaces.com | No submission: it crawls public repos. |
