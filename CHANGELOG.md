@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Version 1.2.2. The plugin's display name is "Rush Agents" in every manifest (`interface.displayName` in `source/plugin.json`). Anthropic's directory refused "Rush" as too close to the mcprush listing, and "Rush Agents" is the name the GitHub App already uses. The plugin id `rush-cloud`, the MCP server name `rush` and every install command are unchanged.
 - Version 1.2.1. `server.json` names the repository (`{"url": "https://github.com/phnx-labs/rush-mcp", "source": "github"}`): GitHub's MCP Registry reads it from the official registry entry and stopped its review without it (request 181043). `scripts/build.ts` writes it from `source/plugin.json`.
 - Claude's plugin lives in `plugins/rush-cloud/`: its manifest, icon, `.mcp.json`, README, license and the six skills. Anthropic's directory takes a folder that holds only the plugin's own files. `claude plugin install rush-cloud@phoenix` is unchanged; a local checkout loads with `claude --plugin-dir plugins/rush-cloud` instead of `--plugin-dir .`. Codex and Cursor read the same skills from there.
 - Cursor manifest `.cursor-plugin/plugin.json`, generated from `source/plugin.json` with the logo, skills and server, so a Cursor Marketplace listing shows the Rush logo. It passes Cursor's published schema (`cursor/plugins` `schemas/plugin.schema.json`), which allows only `name` and `email` in `author`.

@@ -1,6 +1,6 @@
 {
   "name": "rush-cloud",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "description": "Hand Rush a task: an agent does the work in its own cloud computer and returns a pull request, a report, files or an answer, with a record of what it did.",
   "author": {
     "name": "Phoenix Horizon, Inc.",
@@ -18,7 +18,7 @@
   ],
   "license": "MIT",
   "repository": "https://github.com/phnx-labs/rush-mcp",
-  "displayName": "Rush",
+  "displayName": "Rush Agents",
   "icon": ".claude-plugin/icon.png",
   "documentationUrl": "https://getrush.ai/docs/concepts/mcp-server/",
   "supportUrl": "https://github.com/phnx-labs/rush-mcp/issues",
