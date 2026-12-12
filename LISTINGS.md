@@ -78,6 +78,8 @@ Last checked: 2026-12-12.
 | mcpHQ/awesome-mcp-servers (mcphq.org) | [PR #1520](https://github.com/mcpHQ/awesome-mcp-servers/pull/1520) | Opened 2026-12-12: `data/servers.json`, AI, Agents, and Memory, remote OAuth. |
 | yzfly/Awesome-MCP-ZH | [PR #1521](https://github.com/yzfly/Awesome-MCP-ZH/pull/1521) | Opened 2026-12-12: one row in 💻 开发与代码执行, Chinese description, hosted endpoint. (#1520 closed: based on an older README.) |
 | jamesmurdza/awesome-ai-devtools | [PR #1679](https://github.com/jamesmurdza/awesome-ai-devtools/pull/1679) | Opened 2026-12-12 in Web-Based Tools → Coding Agents. Slow maintainer: our agents-cli PR #938 has waited since 2026-08-06. |
+| kailiu42/awesome-coding-agents | [PR #165](https://github.com/kailiu42/awesome-coding-agents/pull/165) | Opened 2026-12-12: one row in CLI Agent Helpers linking the plugin repo, with its GitHub About text as the description (the list requires it). |
+| taskade/awesome-vibe-coding | [PR #261](https://github.com/taskade/awesome-vibe-coding/pull/261) | Opened 2026-12-12: one row at the bottom of AI Agents & Autonomous Coding, links getrush.ai. |
 | MobinX/awesome-mcp-list | [PR #1938](https://github.com/MobinX/awesome-mcp-list/pull/1938) | Opened 2026-12-12. The list asks for the server's source repository; this repo holds the manifests, so it may be closed. |
 | YuzeHao2023/Awesome-MCP-Servers | [PR #1317](https://github.com/YuzeHao2023/Awesome-MCP-Servers/pull/1317) | Opened 2026-12-12. Few outside PRs merge there. |
 | ai-boost/awesome-harness-engineering | [PR #672](https://github.com/ai-boost/awesome-harness-engineering/pull/672) | Declined 2026-12-12: they list only open-source projects or engineering articles. |
@@ -127,6 +129,8 @@ Last checked: 2026-12-12.
 | heilcheng/awesome-agent-skills, VoltAgent/awesome-agent-skills | heilcheng needs 20+ stars and a repo older than 14 days; VoltAgent takes no brand-new skills. Revisit once skills.sh shows installs. |
 | Jenqyang/Awesome-AI-Agents, slavakurilyak/awesome-ai-agents | Checked 2026-12-12. Jenqyang rejects an open-source wrapper whose value is a hosted service; slavakurilyak needs the product's own public repository, and an integration alone does not qualify. |
 | ever-works/awesome-mcp-servers, appcypher/awesome-mcp-servers | Checked 2026-12-12: neither has merged a pull request recently. |
+| aloth/awesome-ai-agents, backblaze-labs/awesome-agent-infrastructure, ikaijua/Awesome-AITools | Checked 2026-12-12. aloth takes a product with no 100-star repo only from an established vendor; backblaze-labs needs an adoption signal (100 stars, 1,000 monthly downloads or independent coverage); ikaijua asks for user counts. Retry once one of those is true. |
+| GetBindu/awesome-claude-code-and-skills | Checked 2026-12-12: an automated check wants more than 10 stars on the linked repo; rush-mcp has fewer. |
 
 ## Checking status
 
