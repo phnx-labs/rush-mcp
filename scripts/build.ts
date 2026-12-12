@@ -49,6 +49,7 @@ const files: Record<string, unknown> = {
     description: summary,
     version,
     websiteUrl: homepage,
+    repository: { url: repository, source: "github" },
     icons: [{ src: icon, mimeType: "image/png", sizes: ["512x512"] }],
     remotes: [{ type: "streamable-http", url }],
   },
