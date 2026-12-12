@@ -22,7 +22,7 @@ Last checked: 2026-12-12.
 
 | Status | Count | Section |
 |---|---|---|
-| Live | 11 | [Live](#live) |
+| Live | 12 | [Live](#live) |
 | Agent apps and automation platforms, in review or waiting | 12 | [Agent apps and automation platforms](#agent-apps-and-automation-platforms) |
 | Directory PRs and forms in review | 34 | [In review](#in-review) |
 | Started, not finished | 3 | [Started, not finished](#started-not-finished) |
@@ -39,6 +39,7 @@ Last checked: 2026-12-12.
 | awesome-codex-plugins (HOL) | [README entry](https://github.com/hashgraph-online/awesome-codex-plugins#readme) | Merged 2026-11-12 in [PR #710](https://github.com/hashgraph-online/awesome-codex-plugins/pull/710) after the logo dropped under their 50 KB icon limit (#13). The listing can be claimed at hol.org/guard/plugins with a GitHub sign-in. |
 | SkillsMP | [phnx-labs/rush-mcp skills](https://skillsmp.com/creators/phnx-labs/rush-mcp/plugins-rush-cloud-skills-get-started) | Indexes public GitHub on its own; its API listed all six skills on 2026-12-12 with 0 stars, so the 2-star rule no longer applies. |
 | agentskill.sh | [@phnx-labs](https://agentskill.sh/@phnx-labs) | Imported 2026-12-12 from the repo URL at agentskill.sh/submit: 6 skills found, 6 imported. It syncs daily. Connecting GitHub there adds a verified badge (not done). |
+| getrush.ai (skills CLI) | `npx skills add getrush.ai` | Live 2026-12-12 in rush/web 0.12.294: getrush.ai serves the Agent Skills discovery index at [/.well-known/agent-skills/index.json](https://getrush.ai/.well-known/agent-skills/index.json) (schema 0.2.0) with the six skills here plus the site's own `rush` skill, read from this repo's main at each rush/web release. |
 | LobeHub | [phnx-labs-rush-mcp](https://lobehub.com/mcp/phnx-labs-rush-mcp) | Listed 2026-12-09 from the public repo. |
 | n8n template library | [Run cloud coding tasks with Rush agents from an n8n form](https://n8n.io/workflows/24696) | Submitted 2026-12-10, approved 2026-12-11. |
 | Sagargupta16/awesome-mcp-servers | [PR #1004](https://github.com/Sagargupta16/awesome-mcp-servers/pull/1004) | Merged 2026-12-12 after the star. |
