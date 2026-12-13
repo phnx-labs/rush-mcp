@@ -46,6 +46,7 @@ Last checked: 2026-12-12.
 | n8n template library | [Run cloud coding tasks with Rush agents from an n8n form](https://n8n.io/workflows/24696) | Submitted 2026-12-10, approved 2026-12-11. |
 | Sagargupta16/awesome-mcp-servers | [PR #1004](https://github.com/Sagargupta16/awesome-mcp-servers/pull/1004) | Merged 2026-12-12 after the star. |
 | TensorBlock/awesome-mcp-servers | [PR #9271](https://github.com/TensorBlock/awesome-mcp-servers/pull/9271) | Merged 2026-12-12 into `docs/code-execution.md`; profile https://tensorblock.co/mcp/servers/getrush-ai-docs-concepts-mcp-server-4df8b35b once their deploy runs. |
+| acvnace/awesome-vibe-coding-resources | [README entry](https://github.com/acvnace/awesome-vibe-coding-resources#readme) | Merged 2026-12-13 in [PR #442](https://github.com/acvnace/awesome-vibe-coding-resources/pull/442), after the review that led to rush-mcp #42 (skills start Rush only when asked). Links the plugin repo. |
 
 ## Agent apps and automation platforms
 
@@ -87,7 +88,6 @@ Last checked: 2026-12-12.
 | BehiSecc/awesome-claude-skills | [PR #2043](https://github.com/BehiSecc/awesome-claude-skills/pull/2043) | Opened 2026-12-12. |
 | karanb192/awesome-claude-skills | [PR #1002](https://github.com/karanb192/awesome-claude-skills/pull/1002) | Opened 2026-12-12. |
 | composio-community/awesome-claude-plugins | [PR #1000](https://github.com/composio-community/awesome-claude-plugins/pull/1000) | Opened 2026-12-12. |
-| acvnace/awesome-vibe-coding-resources | [PR #442](https://github.com/acvnace/awesome-vibe-coding-resources/pull/442) | Opened 2026-12-12. The maintainer asked on 2026-12-12 that skills start Rush only when asked (fixed in #42, plugin 1.2.3) and that the entry describe the hosted service (their wording, applied). Replied; waiting on the maintainer. |
 | punkpeye/awesome-remote-mcp-servers | [PR #2244](https://github.com/punkpeye/awesome-remote-mcp-servers/pull/2244) | Entry points at the `so.phoenix/rush` Glama connector (2026-12-11). Merges once getrush.ai links that connector (phnx-labs/agents#7484). |
 | jaw9c/awesome-remote-mcp-servers | [PR #3777](https://github.com/jaw9c/awesome-remote-mcp-servers/pull/3777) | Opened 2026-12-10. |
 | tensorchord/Awesome-LLMOps | [PR #1442](https://github.com/tensorchord/Awesome-LLMOps/pull/1442) | Opened 2026-12-12, LLMOps table; DCO passes. |
