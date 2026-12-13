@@ -47,6 +47,7 @@ Last checked: 2026-12-12.
 | Sagargupta16/awesome-mcp-servers | [PR #1004](https://github.com/Sagargupta16/awesome-mcp-servers/pull/1004) | Merged 2026-12-12 after the star. |
 | TensorBlock/awesome-mcp-servers | [PR #9271](https://github.com/TensorBlock/awesome-mcp-servers/pull/9271) | Merged 2026-12-12 into `docs/code-execution.md`; profile https://tensorblock.co/mcp/servers/getrush-ai-docs-concepts-mcp-server-4df8b35b once their deploy runs. |
 | acvnace/awesome-vibe-coding-resources | [README entry](https://github.com/acvnace/awesome-vibe-coding-resources#readme) | Merged 2026-12-13 in [PR #442](https://github.com/acvnace/awesome-vibe-coding-resources/pull/442), after the review that led to rush-mcp #42 (skills start Rush only when asked). Links the plugin repo. |
+| VoltAgent/official-mcp-servers | [README entry](https://github.com/VoltAgent/official-mcp-servers#readme) | Merged 2026-12-13 in [PR #218](https://github.com/VoltAgent/official-mcp-servers/pull/218) under Emerging and Independent. Links getrush.ai/docs/concepts/mcp-server/. |
 
 ## Agent apps and automation platforms
 
@@ -91,7 +92,6 @@ Last checked: 2026-12-12.
 | punkpeye/awesome-remote-mcp-servers | [PR #2244](https://github.com/punkpeye/awesome-remote-mcp-servers/pull/2244) | Entry points at the `so.phoenix/rush` Glama connector (2026-12-11). Merges once getrush.ai links that connector (phnx-labs/agents#7484). |
 | jaw9c/awesome-remote-mcp-servers | [PR #3777](https://github.com/jaw9c/awesome-remote-mcp-servers/pull/3777) | Opened 2026-12-10. |
 | tensorchord/Awesome-LLMOps | [PR #1442](https://github.com/tensorchord/Awesome-LLMOps/pull/1442) | Opened 2026-12-12, LLMOps table; DCO passes. |
-| VoltAgent/official-mcp-servers | [PR #218](https://github.com/VoltAgent/official-mcp-servers/pull/218) | Opened 2026-12-12, Emerging and Independent. |
 | e2b-dev/awesome-ai-agents | [PR #2290](https://github.com/e2b-dev/awesome-ai-agents/pull/2290) | CLA signed 2026-12-12; the bot passes. Waiting on the maintainer. |
 | pingan8787/awesome-ai-tools | [PR #602](https://github.com/pingan8787/awesome-ai-tools/pull/602) | Opened 2026-12-12, Dev section. |
 | yzfly/Awesome-AGI-Agents | [PR #46](https://github.com/yzfly/Awesome-AGI-Agents/pull/46) | Opened 2026-12-12, Agents 开发平台 table. |
