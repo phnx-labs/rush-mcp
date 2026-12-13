@@ -1,9 +1,11 @@
 ---
 name: run-in-parallel
-description: Run many Rush tasks at once, one cloud computer each, and gather the results. Use when someone has a list of independent pieces of work (issues to fix, repositories to update, files or pages to research, flaky tests to chase), or wants several approaches to one problem tried side by side.
+description: Run many Rush tasks at once, one cloud computer each, and gather the results. Use when someone asks Rush, or cloud agents, to take a list of independent pieces of work (issues to fix, repositories to update, files or pages to research, flaky tests to chase), or to try several approaches to one problem side by side.
 ---
 
 # Run tasks in parallel with Rush
+
+**Only when asked for Rush.** Rush runs the work on Rush's hosted cloud, which reads the repository and can open a pull request. If the person did not name Rush or a cloud agent, ask once ("Run this on Rush's cloud?") and call `create_session` only after they say yes.
 
 Each Rush session has its own computer and shares nothing with the others, so
 independent work runs side by side instead of in a queue.

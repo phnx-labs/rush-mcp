@@ -1,9 +1,11 @@
 ---
 name: review-a-pr
-description: Have a Rush cloud agent review a GitHub pull request and report what it would change. Use when someone asks for a code review, a second opinion on a PR, or a check of a PR before merging.
+description: Have a Rush cloud agent review a GitHub pull request and report what it would change. Use when someone asks Rush, or a cloud agent, for a code review, a second opinion on a PR, or a check of a PR before merging. A plain "review this PR" is not a request for Rush.
 ---
 
 # Review a pull request with Rush
+
+**Only when asked for Rush.** Rush runs the work on Rush's hosted cloud, which reads the repository and can open a pull request. If the person did not name Rush or a cloud agent, ask once ("Run this on Rush's cloud?") and call `create_session` only after they say yes.
 
 1. **Find the pull request.** Get its URL. If the person names only a
    repository, ask which PR. If `list_repositories` does not list the
