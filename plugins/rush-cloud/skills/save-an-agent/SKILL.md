@@ -1,6 +1,6 @@
 ---
 name: save-an-agent
-description: Save a reusable Rush agent with standing instructions, model and connected accounts, or add a ready-made one from Community, so repeat work starts by name. Use when someone asks for the same kind of task again and again (weekly triage, release notes, PR reviews to a team's standard), or asks to set up, change or find a Rush agent.
+description: Save a reusable Rush agent with standing instructions, model and connected accounts, or add a ready-made one from Community, so repeat work starts by name. Use when someone wants Rush to take the same kind of task again and again (weekly triage, release notes, PR reviews to a team's standard), or asks to set up, change or find a Rush agent.
 ---
 
 # Save a Rush agent

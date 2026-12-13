@@ -5,7 +5,7 @@ description: Run many Rush tasks at once, one cloud computer each, and gather th
 
 # Run tasks in parallel with Rush
 
-**Only when asked for Rush.** Rush runs the work on Rush's hosted cloud, which reads the repository and can open a pull request. If the person did not name Rush or a cloud agent, ask once ("Run this on Rush's cloud?") and call `create_session` only after they say yes.
+**Only when asked for Rush.** A session runs on Rush's hosted cloud and reads any repository it is given and can open pull requests. If the person did not name Rush or a cloud agent, and did not answer `get-started`'s "What would you like done?", ask once per task ("Run this on Rush's cloud?") and call `create_session` only after a yes. For a batch, ask once for the whole batch. On a no, do the work here without Rush, or stop if they asked you to.
 
 Each Rush session has its own computer and shares nothing with the others, so
 independent work runs side by side instead of in a queue.

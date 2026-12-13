@@ -1,11 +1,11 @@
 ---
 name: hand-off-a-task
-description: Hand a task to a Rush cloud agent and bring back the result. Use when someone asks Rush, or a cloud or background agent, to do a piece of work (write tests, upgrade a dependency, research and write a report, investigate an incident), or asks what happened to a task Rush ran earlier.
+description: Hand a task to a Rush cloud agent and bring back the result. Use when someone asks Rush, or a cloud agent, to do a piece of work (write tests, upgrade a dependency, research and write a report, investigate an incident), or asks what happened to a task Rush ran earlier.
 ---
 
 # Hand off a task to Rush
 
-**Only when asked for Rush.** Rush runs the work on Rush's hosted cloud, which reads the repository and can open a pull request. If the person did not name Rush or a cloud agent, ask once ("Run this on Rush's cloud?") and call `create_session` only after they say yes.
+**Only when asked for Rush.** A session runs on Rush's hosted cloud and reads any repository it is given and can open a pull request. If the person did not name Rush or a cloud agent, and did not answer `get-started`'s "What would you like done?", ask once per task ("Run this on Rush's cloud?") and call `create_session` only after a yes. On a no, do the work here without Rush, or stop if they asked you to.
 
 Rush runs the task in its own cloud computer and keeps going while this
 conversation moves on. Tool names may carry a client prefix
