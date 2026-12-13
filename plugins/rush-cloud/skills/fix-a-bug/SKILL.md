@@ -1,9 +1,11 @@
 ---
 name: fix-a-bug
-description: Have a Rush cloud agent reproduce a bug, fix it and open a pull request with a test. Use when someone shares an error, a stack trace, a failing test or CI run, or a bug report or issue and wants it fixed in a repository.
+description: Have a Rush cloud agent reproduce a bug, fix it and open a pull request with a test. Use when someone asks Rush, or a cloud agent, to fix an error, a stack trace, a failing test or CI run, or a bug report or issue in a repository. A plain "fix this bug" is not a request for Rush.
 ---
 
 # Fix a bug with Rush
+
+**Only when asked for Rush.** Rush runs the work on Rush's hosted cloud, which reads the repository and can open a pull request. If the person did not name Rush or a cloud agent, ask once ("Run this on Rush's cloud?") and call `create_session` only after they say yes.
 
 1. **Gather what the agent needs.** The session cannot see this conversation or
    the person's machine, so collect: the repository, the exact error or stack
