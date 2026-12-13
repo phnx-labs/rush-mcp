@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 1.2.3 (2026-12-13)
+
 - Version 1.2.3. `fix-a-bug`, `review-a-pr`, `hand-off-a-task` and `run-in-parallel` start a cloud session only when the person asks for Rush or a cloud agent; a bug fix or review request that does not name Rush no longer matches their descriptions. When Rush was not named, each skill asks once per task (once for a batch) "Run this on Rush's cloud?" before `create_session`, and on a no does the work without Rush; an answer to `get-started`'s question counts as asking. `save-an-agent` now matches only repeat work someone wants Rush to take. Raised in review of the acvnace/awesome-vibe-coding-resources listing (PR #442). Every review test case in `source/plugin.json` already names Rush.
 - Version 1.2.2. The plugin's display name is "Rush Agents" in every manifest (`interface.displayName` in `source/plugin.json`). Anthropic's directory refused "Rush" as too close to the mcprush listing, and "Rush Agents" is the name the GitHub App already uses. The plugin id `rush-cloud`, the MCP server name `rush` and every install command are unchanged.
 - Version 1.2.1. `server.json` names the repository (`{"url": "https://github.com/phnx-labs/rush-mcp", "source": "github"}`): GitHub's MCP Registry reads it from the official registry entry and stopped its review without it (request 181043). `scripts/build.ts` writes it from `source/plugin.json`.
