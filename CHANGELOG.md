@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 1.2.6 (2026-12-14)
+
+- Rush's MCP server no longer takes a server address in `connect_account` (rush/api 0.6.568): an MCP server is connected by its catalog name, and one outside the catalog is added in the console. `hand-off-a-task` says so. Anthropic's directory policy refused 1.2.5 for "One tool reaches any server by address".
+
 ## 1.2.5 (2026-12-14)
 
 - The Claude plugin's README no longer says "download", and its skills no longer name a slash command or a shell command. Anthropic's directory policy refused 1.2.4 again for "Commands in the plugin's text" in README.md.
