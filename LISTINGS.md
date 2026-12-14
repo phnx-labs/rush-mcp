@@ -86,6 +86,7 @@ Last checked: 2026-12-12.
 | spencerpauly/awesome-cursor-skills | [PR #228](https://github.com/spencerpauly/awesome-cursor-skills/pull/228) | Opened 2026-12-14: one line at the bottom of Plugins, linking the plugin repo (Rush is not in the Cursor marketplace yet). |
 | WagnerAgent/awesome-mcp-servers-devops | [PR #197](https://github.com/WagnerAgent/awesome-mcp-servers-devops/pull/197) | Opened 2026-12-14: one row at the bottom of Coding Agents. Its last merge was 2026-11-12. |
 | aliammari1/awesome-ai-tools | [Issue #774](https://github.com/aliammari1/awesome-ai-tools/issues/774) | Filed 2026-12-14 through its tool form: ai-agents, paid, links getrush.ai, affiliation disclosed. A maintainer turns it into a PR. |
+| michielhdoteth/awesome-ai-agent-tools | [PR #425](https://github.com/michielhdoteth/awesome-ai-agent-tools/pull/425) | Opened 2026-12-14: `plugins/catalog.json`, Claude Code. Its validator passed; catalog-only PRs auto-merge once conflict-free. |
 | MobinX/awesome-mcp-list | [PR #1938](https://github.com/MobinX/awesome-mcp-list/pull/1938) | Opened 2026-12-12. The list asks for the server's source repository; this repo holds the manifests, so it may be closed. |
 | YuzeHao2023/Awesome-MCP-Servers | [PR #1317](https://github.com/YuzeHao2023/Awesome-MCP-Servers/pull/1317) | Opened 2026-12-12. Few outside PRs merge there. |
 | ai-boost/awesome-harness-engineering | [PR #672](https://github.com/ai-boost/awesome-harness-engineering/pull/672) | Declined 2026-12-12: they list only open-source projects or engineering articles. |
@@ -138,6 +139,8 @@ Last checked: 2026-12-12.
 | zijian-ni/awesome-ai-agents-2026 | Checked 2026-12-14: wants 100 stars or third-party adoption and declines a submission from the sole maintainer of an unknown project; third-party nominations preferred. |
 | karanb192/awesome-claude-code-mods | Checked 2026-12-14: catalogues plugins that ship hook modules; Rush ships skills and an MCP server, no hooks. |
 | steven2358/awesome-generative-ai | Checked 2026-12-14: pull requests restricted to collaborators since 2026-11-20. |
+| agent-analytics/awesome-multi-agent-orchestrators | Checked 2026-12-14: new entries need 10 stars on the linked repo. |
+| webfuse-com/awesome-claude | Checked 2026-12-14: open-source projects only, last merge 2026-06-12. |
 
 ## Checking status
 
