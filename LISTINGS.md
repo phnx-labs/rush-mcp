@@ -63,7 +63,7 @@ Last checked: 2026-12-12.
 | Meta Muse | platform.muse.ai, 2026-12-09 | Submitted: "We'll review Rush and get in touch." |
 | Zapier | [developer.zapier.com app 252857](https://developer.zapier.com/app/252857/publishing) | Version 1.1.0 submitted for review 2026-12-12 ("Version 1.1.0 went pending") after 3 users had live Classic Zaps. Next Gen (AI-built) Zaps did not count toward the 3. Zapier replies by email within about a week. |
 | Composio toolkit | composio.dev/partnerships/toolkit/instant | Applied 2026-12-09 as a Toolkit Partnership (remote MCP, OAuth with dynamic registration, API key). Composio Instant left unticked. Reply promised in 3 to 5 business days, to contact@phoenix.so. |
-| n8n verified community node | creators.n8n.io → Submit node package | `n8n-nodes-rush` 0.1.1 is on npm with provenance (publish.yml run 48950277845). The submission ends with a one-time token n8n emails to contact@phoenix.so, valid 15 minutes; the 2026-12-12 tokens expired before they were entered, so it needs one more submit and confirm. |
+| n8n verified community node | creators.n8n.io, `n8n-nodes-rush` 0.1.1, demo video 2026-12-14 | Manual review: under review. The 101 s uncut video shows the npm install, the credential test, Start session and Rush as an AI Agent tool. n8n says up to 4 weeks. |
 | n8n Tech Partner (in-app MCP registry) | n8n partner form, 2026-12-09 | Application received; n8n said 5 business days. |
 | Activepieces piece | [activepieces/activepieces#18232](https://github.com/activepieces/activepieces/pull/18232) | Open; needs the Activepieces CLA signed (owner's call). |
 | Gumloop | help-form integration request, 2026-12-09 | No public listing path; ticket filed. |
