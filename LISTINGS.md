@@ -113,6 +113,8 @@ Last checked: 2026-12-12.
 
 | Directory | State | Next step |
 |---|---|---|
+| AlternativeTo | Submitted as "Rush Cloud" from the owner's account 2026-12-13; tags (AI agent, AI coding assistant, code review, task automation, recurring tasks) and Commercial pricing ($40 to $300 a month) added 2026-12-14. In the free review queue. | Wait, or the owner pays $25 for priority review. |
+| SaaSHub | [saashub.com/rush-cloud](https://www.saashub.com/rush-cloud) submitted from the owner's account; pricing filled and the listing verified 2026-12-14. Pending approval (a week to months). | Wait, or the owner pays for Priority+. |
 | Glama | Lists [`so.phoenix/rush`](https://glama.ai/mcp/connectors/so.phoenix/rush) from the registry. Ownership verified 2026-11-12 through `https://phoenix.so/.well-known/glama.json` (getrush.ai Google account). Unhealthy: its health check calls `/mcp` with no credentials and gets 401 `AUTH_FAILED`. | Add a test profile under Admin → Test profile. It needs a standing Rush credential (OAuth sign-in or an API key header); the owner picks which account. |
 | awesome-remote-mcp-servers | Not filed. | Its CONTRIBUTING needs a Glama connector badge, an endpoint that answers `initialize`, a page on our own website linking to the Glama connector (a README does not count) and a star on the repo from the PR's account. Fix the Glama row first, then add the link on getrush.ai. punkpeye/awesome-mcp-servers sends remote-only servers here. |
 | github/awesome-copilot (41k stars) | Filed as [issue #6968](https://github.com/github/awesome-copilot/issues/6968); automated intake passed, labelled ready-for-review. | Maintainer review. |
