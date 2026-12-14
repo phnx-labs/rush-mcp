@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 1.2.4 (2026-12-14)
+
+- The Claude plugin's README says to add Rush Agents from the Claude plugin directory and no longer shows an install command, and `get-started` no longer says "install". Anthropic's directory policy refused 1.2.3 for a shell command in the README.
+
 ## 1.2.3 (2026-12-13)
 
 - Version 1.2.3. `fix-a-bug`, `review-a-pr`, `hand-off-a-task` and `run-in-parallel` start a cloud session only when the person asks for Rush or a cloud agent; a bug fix or review request that does not name Rush no longer matches their descriptions. When Rush was not named, each skill asks once per task (once for a batch) "Run this on Rush's cloud?" before `create_session`, and on a no does the work without Rush; an answer to `get-started`'s question counts as asking. `save-an-agent` now matches only repeat work someone wants Rush to take. Raised in review of the acvnace/awesome-vibe-coding-resources listing (PR #442). Every review test case in `source/plugin.json` already names Rush.
