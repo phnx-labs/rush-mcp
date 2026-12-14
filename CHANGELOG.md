@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 1.2.5 (2026-12-14)
+
+- The Claude plugin's README no longer says "download", and its skills no longer name a slash command or a shell command. Anthropic's directory policy refused 1.2.4 again for "Commands in the plugin's text" in README.md.
+
 ## 1.2.4 (2026-12-14)
 
 - The Claude plugin's README says to add Rush Agents from the Claude plugin directory and no longer shows an install command, and `get-started` no longer says "install". Anthropic's directory policy refused 1.2.3 for a shell command in the README.

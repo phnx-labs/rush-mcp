@@ -34,8 +34,8 @@ The plugin runs no code on your machine. Claude calls Rush's tools at
 status and result. Signing in opens Rush's sign-in and consent pages on
 `api.phoenix.so`, `cloud.getrush.ai` and `id.phoenix.so` in your browser. The
 run card that Claude draws opens a link only when you click it: the session in
-the console (`cloud.getrush.ai`), its pull request on GitHub, or a download
-link for a file it made.
+the console (`cloud.getrush.ai`), its pull request on GitHub, or a file it
+made.
 
 A task reaches only the connections, repository and Project you name. Rush
 keeps session histories for 24 months or until you delete them; the

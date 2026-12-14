@@ -28,7 +28,7 @@ chat, and never report a result Rush did not return.
    (`list_connections`). Leave out what the task does not need; with no
    `agent`, Claude Code does the work.
 3. **Start it.** Call `create_session` once, with a fresh UUID you write
-   yourself as `request_id` (no shell command needed). If the call errors and
+   yourself as `request_id`. If the call errors and
    you retry, send the same `request_id` so only one session starts. For
    independent tasks, start one session each.
 4. **Wait.** Tell the person it is running, then call `wait_for_sessions` with
