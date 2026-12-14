@@ -22,8 +22,8 @@ Last checked: 2026-12-12.
 
 | Status | Count | Section |
 |---|---|---|
-| Live | 12 | [Live](#live) |
-| Agent apps and automation platforms, in review or waiting | 12 | [Agent apps and automation platforms](#agent-apps-and-automation-platforms) |
+| Live | 20 | [Live](#live) |
+| Agent apps and automation platforms, in review or waiting | 11 | [Agent apps and automation platforms](#agent-apps-and-automation-platforms) |
 | Directory PRs and forms in review | 34 | [In review](#in-review) |
 | Started, not finished | 3 | [Started, not finished](#started-not-finished) |
 | Not submitted, with the reason | 10 | [Not submitted](#not-submitted) |
@@ -51,13 +51,13 @@ Last checked: 2026-12-12.
 | VoltAgent/official-mcp-servers | [README entry](https://github.com/VoltAgent/official-mcp-servers#readme) | Merged 2026-12-13 in [PR #218](https://github.com/VoltAgent/official-mcp-servers/pull/218) under Emerging and Independent. Links getrush.ai/docs/concepts/mcp-server/. |
 | toolsdk-ai/toolsdk-mcp-registry | [`packages/coding-agents/rush.json`](https://github.com/toolsdk-ai/toolsdk-mcp-registry/blob/main/packages/coding-agents/rush.json) | Merged 2026-12-13 in [PR #2050](https://github.com/toolsdk-ai/toolsdk-mcp-registry/pull/2050). Their generated README index did not list Rush yet on 2026-12-13; it regenerates on their side. |
 | 5ire (mcpsvr.com) | [nanbingxyz/mcpsvr#187](https://github.com/nanbingxyz/mcpsvr/pull/187) | Merged 2026-12-14: `servers/rush.json` (through `mcp-remote`) in 5ire's server catalog. |
+| Claude plugin directory | Rush Agents, live in the Claude plugin directory (claude.ai and Claude Code) | Live 2026-12-14 at 1.2.7. The automatic policy refused 1.2.3 to 1.2.6 for install wording in the README and for `connect_account` taking any server address; rush/api 0.6.568 made it take a catalog server by name. |
 
 ## Agent apps and automation platforms
 
 | Platform | Submitted | Status, and what it waits on |
 |---|---|---|
 | Claude connectors directory | claude.ai/directory/manage, MCP connector, 2026-12-06 | In review, no reviewer feedback as of 2026-12-11. |
-| Claude plugin directory | claude.ai/directory/manage, plugin bundle, 2026-12-07 | Needs changes: the scan refused the name "Rush" as confusable with another publisher (mcprush). Appeal CASE-9D8FF313 sent 2026-12-07, no answer yet. The next scan reads 1.2.1 from main. |
 | OpenAI (ChatGPT apps and Codex plugins) | platform.openai.com/plugins, 2026-12-09 | Rush 1.2.0 in review, with test cases and a demo video ([PR #19](https://github.com/phnx-labs/rush-mcp/pull/19)). |
 | Cursor Marketplace | cursor.com/marketplace/publish, 2026-12-08 | No reply as of 2026-12-12; no page at cursor.com/marketplace/rush. Questions go to marketplace-publishing@cursor.com. |
 | Grok marketplace (Grok Bot and Cursor) | grok.com/marketplace/submit-a-plugin | Submitted 2026-12-09; not in the plugin marketplace as of 2026-12-12. |
