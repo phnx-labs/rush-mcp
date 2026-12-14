@@ -1,11 +1,11 @@
 ---
 name: get-started
-description: First run with Rush. Use right after the plugin is installed, or when someone asks what Rush is, how to start, or how to hand it their first task.
+description: First run with Rush. Use right after the plugin is added, or when someone asks what Rush is, how to start, or how to hand it their first task.
 ---
 
 # Get started with Rush
 
-Take the person from install to one finished task in three short turns. Never
+Take the person from setup to one finished task in three short turns. Never
 ask for a password, token or API key in chat, and never invent a result.
 
 1. **Check the connection and ask.** Call `list_repositories`. If the client
