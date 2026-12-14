@@ -15,14 +15,10 @@ it well.
 - `run-in-parallel`: many independent tasks at once, one cloud computer each.
 - `save-an-agent`: a reusable agent with standing instructions, or one from Community.
 
-## Add it
-
-Add Rush Agents from the Claude plugin directory, in claude.ai or in Claude Code.
-
 ## Before you start
 
-You need a Rush account. Tasks on code also need the Rush GitHub App on the
-repository. The first time Claude calls a Rush tool, your browser opens to sign
+You need a Rush account. Tasks on code work on the repositories Rush's GitHub
+App can reach. The first time Claude calls a Rush tool, your browser opens to sign
 in to Rush. Sign-in uses OAuth with dynamic client registration and PKCE, so
 there is no API key to copy. Runs use the Claude or ChatGPT account you
 connected to Rush, or Rush's own models within the free trial.
