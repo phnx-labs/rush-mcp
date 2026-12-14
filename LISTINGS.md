@@ -82,6 +82,9 @@ Last checked: 2026-12-12.
 | jamesmurdza/awesome-ai-devtools | [PR #1679](https://github.com/jamesmurdza/awesome-ai-devtools/pull/1679) | Opened 2026-12-12 in Web-Based Tools → Coding Agents. Slow maintainer: our agents-cli PR #938 has waited since 2026-08-06. |
 | kailiu42/awesome-coding-agents | [PR #165](https://github.com/kailiu42/awesome-coding-agents/pull/165) | Opened 2026-12-12: one row in CLI Agent Helpers linking the plugin repo, with its GitHub About text as the description (the list requires it). |
 | taskade/awesome-vibe-coding | [PR #261](https://github.com/taskade/awesome-vibe-coding/pull/261) | Opened 2026-12-12: one row at the bottom of AI Agents & Autonomous Coding, links getrush.ai. |
+| spencerpauly/awesome-cursor-skills | [PR #228](https://github.com/spencerpauly/awesome-cursor-skills/pull/228) | Opened 2026-12-14: one line at the bottom of Plugins, linking the plugin repo (Rush is not in the Cursor marketplace yet). |
+| WagnerAgent/awesome-mcp-servers-devops | [PR #197](https://github.com/WagnerAgent/awesome-mcp-servers-devops/pull/197) | Opened 2026-12-14: one row at the bottom of Coding Agents. Its last merge was 2026-11-12. |
+| aliammari1/awesome-ai-tools | [Issue #774](https://github.com/aliammari1/awesome-ai-tools/issues/774) | Filed 2026-12-14 through its tool form: ai-agents, paid, links getrush.ai, affiliation disclosed. A maintainer turns it into a PR. |
 | MobinX/awesome-mcp-list | [PR #1938](https://github.com/MobinX/awesome-mcp-list/pull/1938) | Opened 2026-12-12. The list asks for the server's source repository; this repo holds the manifests, so it may be closed. |
 | YuzeHao2023/Awesome-MCP-Servers | [PR #1317](https://github.com/YuzeHao2023/Awesome-MCP-Servers/pull/1317) | Opened 2026-12-12. Few outside PRs merge there. |
 | ai-boost/awesome-harness-engineering | [PR #672](https://github.com/ai-boost/awesome-harness-engineering/pull/672) | Declined 2026-12-12: they list only open-source projects or engineering articles. |
@@ -131,6 +134,10 @@ Last checked: 2026-12-12.
 | ever-works/awesome-mcp-servers, appcypher/awesome-mcp-servers | Checked 2026-12-12: neither has merged a pull request recently. |
 | aloth/awesome-ai-agents, backblaze-labs/awesome-agent-infrastructure, ikaijua/Awesome-AITools | Checked 2026-12-12. aloth takes a product with no 100-star repo only from an established vendor; backblaze-labs needs an adoption signal (100 stars, 1,000 monthly downloads or independent coverage); ikaijua asks for user counts. Retry once one of those is true. |
 | GetBindu/awesome-claude-code-and-skills | Checked 2026-12-12: an automated check wants more than 10 stars on the linked repo; rush-mcp has fewer. |
+| alexmili/awesome-mcp, jackyst0/awesome-agent-skills | Checked 2026-12-14: an automated check closes a PR whose repo has fewer than 10 stars (alexmili) or 512 stars (jackyst0). |
+| zijian-ni/awesome-ai-agents-2026 | Checked 2026-12-14: wants 100 stars or third-party adoption and declines a submission from the sole maintainer of an unknown project; third-party nominations preferred. |
+| karanb192/awesome-claude-code-mods | Checked 2026-12-14: catalogues plugins that ship hook modules; Rush ships skills and an MCP server, no hooks. |
+| steven2358/awesome-generative-ai | Checked 2026-12-14: pull requests restricted to collaborators since 2026-11-20. |
 
 ## Checking status
 
