@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 1.2.7 (2026-12-14)
+
+- The Claude plugin's README drops its "Add it" section and no longer reads as a setup step for the GitHub App. Anthropic's directory policy refused 1.2.6 for "Files with commands or web addresses: README.md (install)", though no file had that word.
+
 ## 1.2.6 (2026-12-14)
 
 - Rush's MCP server no longer takes a server address in `connect_account` (rush/api 0.6.568): an MCP server is connected by its catalog name, and one outside the catalog is added in the console. `hand-off-a-task` says so. Anthropic's directory policy refused 1.2.5 for "One tool reaches any server by address".
