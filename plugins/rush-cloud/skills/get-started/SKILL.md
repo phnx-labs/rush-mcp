@@ -9,8 +9,7 @@ Take the person from setup to one finished task in three short turns. Never
 ask for a password, token or API key in chat, and never invent a result.
 
 1. **Check the connection and ask.** Call `list_repositories`. If the client
-   asks the person to sign in, tell them to finish signing in to Rush (in
-   Claude Code: `/mcp`, then Rush) and stop until they have. Then say in one
+   asks the person to sign in, tell them to finish signing in to Rush and stop until they have. Then say in one
    sentence what Rush is: an agent that does a task in its own cloud computer
    and hands back the result with a record of what it did. Ask one question:
    "What would you like done? It can be on one of your repositories, or need
