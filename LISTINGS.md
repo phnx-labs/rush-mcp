@@ -49,6 +49,7 @@ Last checked: 2026-12-12.
 | acvnace/awesome-vibe-coding-resources | [README entry](https://github.com/acvnace/awesome-vibe-coding-resources#readme) | Merged 2026-12-13 in [PR #442](https://github.com/acvnace/awesome-vibe-coding-resources/pull/442), after the review that led to rush-mcp #42 (skills start Rush only when asked). Links the plugin repo. |
 | VoltAgent/official-mcp-servers | [README entry](https://github.com/VoltAgent/official-mcp-servers#readme) | Merged 2026-12-13 in [PR #218](https://github.com/VoltAgent/official-mcp-servers/pull/218) under Emerging and Independent. Links getrush.ai/docs/concepts/mcp-server/. |
 | toolsdk-ai/toolsdk-mcp-registry | [`packages/coding-agents/rush.json`](https://github.com/toolsdk-ai/toolsdk-mcp-registry/blob/main/packages/coding-agents/rush.json) | Merged 2026-12-13 in [PR #2050](https://github.com/toolsdk-ai/toolsdk-mcp-registry/pull/2050). Their generated README index did not list Rush yet on 2026-12-13; it regenerates on their side. |
+| 5ire (mcpsvr.com) | [nanbingxyz/mcpsvr#187](https://github.com/nanbingxyz/mcpsvr/pull/187) | Merged 2026-12-14: `servers/rush.json` (through `mcp-remote`) in 5ire's server catalog. |
 
 ## Agent apps and automation platforms
 
@@ -99,7 +100,6 @@ Last checked: 2026-12-12.
 | pingan8787/awesome-ai-tools | [PR #602](https://github.com/pingan8787/awesome-ai-tools/pull/602) | Opened 2026-12-12, Dev section. |
 | yzfly/Awesome-AGI-Agents | [PR #46](https://github.com/yzfly/Awesome-AGI-Agents/pull/46) | Opened 2026-12-12, Agents 开发平台 table. |
 | Kilo Code marketplace | [Kilo-Org/kilo-marketplace#1105](https://github.com/Kilo-Org/kilo-marketplace/pull/1105) | Opened 2026-12-12: `mcps/rush/MCP.yaml`, remote OAuth. Their review bot recommends merge. |
-| 5ire (mcpsvr.com) | [nanbingxyz/mcpsvr#187](https://github.com/nanbingxyz/mcpsvr/pull/187) | Opened 2026-12-12: `servers/rush.json` through `mcp-remote`. |
 | mcphub.nvim registry | [ravitemer/mcp-registry#135](https://github.com/ravitemer/mcp-registry/pull/135) | Opened 2026-12-12: `servers/rush.yaml`. |
 | Obot MCP catalog | [obot-platform/mcp-catalog#1775](https://github.com/obot-platform/mcp-catalog/pull/1775) | Opened 2026-12-12: `remotes/rush.yaml` with the 20 tools from the server card. |
 | Raycast MCP Registry extension | [raycast/extensions#34965](https://github.com/raycast/extensions/pull/34965) | Opened 2026-12-12: an `OFFICIAL_ENTRIES` row with `remoteUrl: https://api.phoenix.so/mcp` and a CHANGELOG line. Not built locally (no macOS Raycast); their CI builds it. |
