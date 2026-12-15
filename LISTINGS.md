@@ -22,10 +22,10 @@ Last checked: 2026-12-14.
 
 | Status | Count | Section |
 |---|---|---|
-| Live | 20 | [Live](#live) |
+| Live | 24 | [Live](#live) |
 | Agent apps and automation platforms, in review or waiting | 11 | [Agent apps and automation platforms](#agent-apps-and-automation-platforms) |
 | Directory PRs and forms in review | 34 | [In review](#in-review) |
-| Started, not finished | 3 | [Started, not finished](#started-not-finished) |
+| Started, not finished | 5 | [Started, not finished](#started-not-finished) |
 | Not submitted, with the reason | 10 | [Not submitted](#not-submitted) |
 
 ## Live
@@ -55,6 +55,7 @@ Last checked: 2026-12-14.
 | toolsdk-ai/toolsdk-mcp-registry | [`packages/coding-agents/rush.json`](https://github.com/toolsdk-ai/toolsdk-mcp-registry/blob/main/packages/coding-agents/rush.json) | Merged 2026-12-13 in [PR #2050](https://github.com/toolsdk-ai/toolsdk-mcp-registry/pull/2050). Their generated README index did not list Rush yet on 2026-12-13; it regenerates on their side. |
 | 5ire (mcpsvr.com) | [nanbingxyz/mcpsvr#187](https://github.com/nanbingxyz/mcpsvr/pull/187) | Merged 2026-12-14: `servers/rush.json` (through `mcp-remote`) in 5ire's server catalog. |
 | Claude plugin directory | Rush Agents, live in the Claude plugin directory (claude.ai and Claude Code) | Live 2026-12-14 at 1.2.7. The automatic policy refused 1.2.3 to 1.2.6 for install wording in the README and for `connect_account` taking any server address; rush/api 0.6.568 made it take a catalog server by name. |
+| Glama | [`so.phoenix/rush`](https://glama.ai/mcp/connectors/so.phoenix/rush) | Listed from the registry; ownership verified 2026-11-12 through `https://phoenix.so/.well-known/glama.json`. Healthy since 2026-12-14 23:22 UTC with all 20 tools indexed. Its health check signs in with a "Read runs only" API key from a separate, empty Rush account (secrets bundle `rush-glama-test`, PHNX-4762), set under Admin → Test profile. The key can list tools and read runs but cannot start one; it expires 2027-12-14, so renew it before then. |
 
 ## Agent apps and automation platforms
 
@@ -102,7 +103,7 @@ Last checked: 2026-12-14.
 | BehiSecc/awesome-claude-skills | [PR #2043](https://github.com/BehiSecc/awesome-claude-skills/pull/2043) | Opened 2026-12-12. |
 | karanb192/awesome-claude-skills | [PR #1002](https://github.com/karanb192/awesome-claude-skills/pull/1002) | Opened 2026-12-12. |
 | composio-community/awesome-claude-plugins | [PR #1000](https://github.com/composio-community/awesome-claude-plugins/pull/1000) | Opened 2026-12-12. |
-| punkpeye/awesome-remote-mcp-servers | [PR #2244](https://github.com/punkpeye/awesome-remote-mcp-servers/pull/2244) | Entry points at the `so.phoenix/rush` Glama connector (2026-12-11). Merges once getrush.ai links that connector (phnx-labs/agents#7484). |
+| punkpeye/awesome-remote-mcp-servers | [PR #2244](https://github.com/punkpeye/awesome-remote-mcp-servers/pull/2244) | Entry points at the `so.phoenix/rush` Glama connector (2026-12-11). getrush.ai links that connector, and Glama reads Healthy since 2026-12-14 (said so on the PR). Waits on the maintainer. |
 | jaw9c/awesome-remote-mcp-servers | [PR #3777](https://github.com/jaw9c/awesome-remote-mcp-servers/pull/3777) | Opened 2026-12-10. |
 | tensorchord/Awesome-LLMOps | [PR #1442](https://github.com/tensorchord/Awesome-LLMOps/pull/1442) | Opened 2026-12-12, LLMOps table; DCO passes. |
 | e2b-dev/awesome-ai-agents | [PR #2290](https://github.com/e2b-dev/awesome-ai-agents/pull/2290) | CLA signed 2026-12-12; the bot passes. Waiting on the maintainer. |
@@ -125,7 +126,6 @@ Last checked: 2026-12-14.
 | SaaSHub | [saashub.com/rush-cloud](https://www.saashub.com/rush-cloud) submitted from the owner's account; pricing filled and the listing verified 2026-12-14. Pending approval (a week to months). | Wait, or the owner pays for Priority+. |
 | G2 | Owner signed in (personal Gmail account); Add Product filled in 2026-12-14: URL verified with `https://getrush.ai/`, company step done (Rush, Phoenix Horizon, logo, description), cross-listed to Capterra, GetApp and Software Advice. Not confirmed submitted: no G2 email and myG2 lists no products as of 2026-12-15. | The owner ticks G2's Privacy Policy and Terms of Use boxes and clicks Submit. |
 | Launching Next | Submitted by the owner 2026-12-15 (submission 202537): in the free queue, estimated wait 4 months. | Wait; the fast-track upgrade is optional and the owner's call. |
-| Glama | Lists [`so.phoenix/rush`](https://glama.ai/mcp/connectors/so.phoenix/rush) from the registry. Ownership verified 2026-11-12 through `https://phoenix.so/.well-known/glama.json` (getrush.ai Google account). Unhealthy: its health check calls `/mcp` with no credentials and gets 401 `AUTH_FAILED`. | Add a test profile under Admin → Test profile. It needs a standing Rush credential (OAuth sign-in or an API key header); the owner picks which account. |
 | github/awesome-copilot (41k stars) | [Issue #6968](https://github.com/github/awesome-copilot/issues/6968) was rejected 2026-12-15: the root install gave Copilot the server and no skills, and the root `onboardingSkill` path was missing. Fixed in #63 and #64 and resubmitted as [issue #7188](https://github.com/github/awesome-copilot/issues/7188) with plugin path `plugins/rush-cloud`; automated intake passed, labelled ready-for-review. | Maintainer review. |
 
 ## Not submitted
