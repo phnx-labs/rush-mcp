@@ -162,6 +162,8 @@ Last checked: 2026-12-14.
 | SaaSworthy | Checked 2026-12-15: the free listing goes through a "Talk to Us" sales form, a message from the owner. |
 | AI Agents Directory, ToolPilot, Dang | Checked 2026-12-15: a free listing requires their badge with a backlink on getrush.ai (a rush/web change); otherwise paid ($19 to $49). |
 | Aixploria | Checked 2026-12-15: no free listings, from $79. |
+| TopAI.tools, Easy With AI, Aitoolnet | Checked 2026-12-15: paid only ($47, $125 and $9.90 one-time). |
+| There's An AI For That, Toolify | Checked 2026-12-15: need an account sign-up, and the launch plans are paid. |
 | AI Agent Store (aiagentstore.ai) | Checked 2026-12-15: needs an account sign-up. |
 | aitoolsdirectory.com | Checked 2026-12-15: lists consumer tools only and discards descriptions written with AI tools. |
 | StartupInspire, Startupbase, mcpservers.com | Checked 2026-12-15: need an account (StartupInspire's also has a terms box). |
