@@ -12,7 +12,7 @@ Last checked: 2026-12-14.
 | Piece | What it is | Where it lives |
 |---|---|---|
 | MCP server | `https://api.phoenix.so/mcp`, streamable HTTP, OAuth with dynamic client registration or a Rush API key. 20 tools: `create_session`, `get_session`, `wait_for_sessions`, `list_sessions`, `send_session_message`, `cancel_session`, `list_session_events`, `get_session_changes`, `get_session_artifact`, `list_agents`, `get_agent`, `create_agent`, `update_agent`, `create_project`, `list_projects`, `get_project`, `list_models`, `list_connections`, `connect_account`, `list_repositories` | rush/api; tool list at `https://api.phoenix.so/.well-known/mcp/server-card.json` |
-| Plugin | The MCP server plus six skills, packaged for Claude Code, Codex, Cursor and Gemini CLI | this repo: `plugins/rush-cloud`, `.claude-plugin`, `.codex-plugin`, `.cursor-plugin`, `gemini-extension.json` |
+| Plugin | The MCP server plus six skills, packaged for Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot CLI and Antigravity | this repo: `plugins/rush-cloud` (Agent Plugins `plugin.json`, Antigravity `mcp_config.json`), `.claude-plugin`, `.codex-plugin`, `.cursor-plugin`, `gemini-extension.json` |
 | Skills | `get-started`, `hand-off-a-task`, `fix-a-bug`, `review-a-pr`, `run-in-parallel`, `save-an-agent` | `plugins/rush-cloud/skills/` |
 | Registry entry | `so.phoenix/rush` in the official MCP Registry | `server.json` |
 | n8n node | `n8n-nodes-rush` on npm, published from GitHub Actions with provenance | [phnx-labs/n8n-nodes-rush](https://github.com/phnx-labs/n8n-nodes-rush) |
@@ -24,9 +24,9 @@ Last checked: 2026-12-14.
 |---|---|---|
 | Live | 24 | [Live](#live) |
 | Agent apps and automation platforms, in review or waiting | 11 | [Agent apps and automation platforms](#agent-apps-and-automation-platforms) |
-| Directory PRs and forms in review | 34 | [In review](#in-review) |
+| Directory PRs and forms in review | 37 | [In review](#in-review) |
 | Started, not finished | 5 | [Started, not finished](#started-not-finished) |
-| Not submitted, with the reason | 10 | [Not submitted](#not-submitted) |
+| Not submitted, with the reason | 40 | [Not submitted](#not-submitted) |
 
 ## Live
 
@@ -116,6 +116,7 @@ Last checked: 2026-12-14.
 | mcp.directory | mcp.directory/submit and /submit-skill | Submitted 2026-12-12: the repo as a server, and `hand-off-a-task` as a skill. Review promised within 24 hours, by email to contact@phoenix.so. |
 | claude-plugins.dev | [Kamalnrf/claude-plugins#155](https://github.com/Kamalnrf/claude-plugins/issues/155) | Its crawler had not indexed the repo after a month; asked for indexing 2026-12-12. buildwithclaude.com reads similar data, so recheck it after. |
 | skills.sh | [search](https://skills.sh/api/search?q=phnx-labs) | Ranks by skills CLI install telemetry; no form. `npx skills add phnx-labs/rush-mcp` was run 2026-12-12 (all six installed). Shows once the install count is picked up. |
+| biTQ-m/awesome-antigravity-plugins (214 stars) | [PR #121](https://github.com/biTQ-m/awesome-antigravity-plugins/pull/121) | Opened 2026-12-15, after [#82](https://github.com/phnx-labs/rush-mcp/pull/82) made `agy plugin install` of `plugins/rush-cloud` install the `rush` server with the skills, and documented it. Entry under Cloud, SRE & Personal Agent Assistants, in English and Chinese; the list's `validate.py` passes. The list merges most PRs the same day. |
 
 ## Started, not finished
 
@@ -153,7 +154,6 @@ Last checked: 2026-12-14.
 | zijian-ni/awesome-ai-agents-2026 | Checked 2026-12-14: wants 100 stars or third-party adoption and declines a submission from the sole maintainer of an unknown project; third-party nominations preferred. |
 | karanb192/awesome-claude-code-mods | Checked 2026-12-14: catalogues plugins that ship hook modules; Rush ships skills and an MCP server, no hooks. |
 | steven2358/awesome-generative-ai | Checked 2026-12-14: pull requests restricted to collaborators since 2026-11-20. |
-| biTQ-m/awesome-antigravity-plugins | Checked 2026-12-14: lists only integrations built for Antigravity. Eligible once rush-mcp documents an Antigravity install. |
 | mb-mal/awesome-ai-agents-frameworks, Salesably/awesome-ai-agents-for-sales | Checked 2026-12-14: lists agent frameworks and sales agents; Rush is neither. |
 | helloianneo/awesome-claude-code-skills | Checked 2026-12-14: one person's curated picks in Chinese, no outside entries merged. |
 | dalisoft/awesome-ai-coding | Checked 2026-12-15: Orchestrators needs a repo at least 60 days old with 50 stars (rush-mcp: created 2026-11-04, 0 stars). |
