@@ -5,7 +5,7 @@ registry and automation platform, what was submitted there, and what each is
 waiting on. Update a row when its status changes. Submission fields and review
 test cases are in [SUBMISSION.md](SUBMISSION.md).
 
-Last checked: 2026-12-12.
+Last checked: 2026-12-14.
 
 ## What we list
 
@@ -63,9 +63,9 @@ Last checked: 2026-12-12.
 | Cursor Marketplace | cursor.com/marketplace/publish, 2026-12-08 | No reply as of 2026-12-12; no page at cursor.com/marketplace/rush. Questions go to marketplace-publishing@cursor.com. |
 | Grok marketplace (Grok Bot and Cursor) | grok.com/marketplace/submit-a-plugin | Submitted 2026-12-09; not in the plugin marketplace as of 2026-12-12. |
 | Meta Muse | platform.muse.ai, 2026-12-09 | Submitted: "We'll review Rush and get in touch." |
-| Zapier | [developer.zapier.com app 252857](https://developer.zapier.com/app/252857/publishing) | Version 1.1.0 submitted for review 2026-12-12 ("Version 1.1.0 went pending") after 3 users had live Classic Zaps. Next Gen (AI-built) Zaps did not count toward the 3. Zapier replies by email within about a week. Still pending 2026-12-14; the test Zaps run without errors (the Dec 12 STALE_ETAG error on Find Sessions did not recur). |
+| Zapier | [developer.zapier.com app 252857](https://developer.zapier.com/app/252857/publishing) | Version 1.1.0 submitted for review 2026-12-12 ("Version 1.1.0 went pending") after 3 users had live Classic Zaps. Next Gen (AI-built) Zaps did not count toward the 3. Zapier replies by email within about a week. Still pending 2026-12-14. The free plan was at 827 of 1,000 tasks: "Rush test: Find Sessions" fires on every new session in the org, so it was turned off 2026-12-14 and the other 12 test Zaps stay on. Its STALE_ETAG errors (Dec 12 and 13) were two runs seconds apart both changing the same saved agent, the API refusing the second edit as intended. |
 | Composio toolkit | composio.dev/partnerships/toolkit/instant | Applied 2026-12-09 as a Toolkit Partnership (remote MCP, OAuth with dynamic registration, API key). Composio Instant left unticked. Reply promised in 3 to 5 business days, to contact@phoenix.so. |
-| n8n verified community node | creators.n8n.io, `n8n-nodes-rush` 0.1.1, demo video 2026-12-14 | Manual review: under review. The 101 s uncut video shows the npm install, the credential test, Start session and Rush as an AI Agent tool. n8n says up to 4 weeks. |
+| n8n verified community node | creators.n8n.io, `n8n-nodes-rush` 0.1.1, demo video 2026-12-14 | Approved 2026-12-14 (email: "approved by the n8n team and is now part of our verified nodes"); n8n publishes it in its node panel next. |
 | n8n Tech Partner (in-app MCP registry) | n8n partner form, 2026-12-09 | Application received; n8n said 5 business days. |
 | Activepieces piece | [activepieces/activepieces#18232](https://github.com/activepieces/activepieces/pull/18232) | Open; needs the Activepieces CLA signed (owner's call). |
 | Gumloop | help-form integration request, 2026-12-09 | No public listing path; ticket filed. |
@@ -121,7 +121,7 @@ Last checked: 2026-12-12.
 | G2 | Owner signed in; Add Product started 2026-12-14. The form's website field ignores automated input, so Verify URL stays disabled. | The owner pastes `https://getrush.ai/pricing/` and clicks Verify URL; an agent fills in the rest. |
 | Glama | Lists [`so.phoenix/rush`](https://glama.ai/mcp/connectors/so.phoenix/rush) from the registry. Ownership verified 2026-11-12 through `https://phoenix.so/.well-known/glama.json` (getrush.ai Google account). Unhealthy: its health check calls `/mcp` with no credentials and gets 401 `AUTH_FAILED`. | Add a test profile under Admin → Test profile. It needs a standing Rush credential (OAuth sign-in or an API key header); the owner picks which account. |
 | awesome-remote-mcp-servers | Not filed. | Its CONTRIBUTING needs a Glama connector badge, an endpoint that answers `initialize`, a page on our own website linking to the Glama connector (a README does not count) and a star on the repo from the PR's account. Fix the Glama row first, then add the link on getrush.ai. punkpeye/awesome-mcp-servers sends remote-only servers here. |
-| github/awesome-copilot (41k stars) | Filed as [issue #6968](https://github.com/github/awesome-copilot/issues/6968); automated intake passed, labelled ready-for-review. | Maintainer review. |
+| github/awesome-copilot (41k stars) | [Issue #6968](https://github.com/github/awesome-copilot/issues/6968) was rejected 2026-12-15: the root install gave Copilot the server and no skills, and the root `onboardingSkill` path was missing. Fixed in #63 and #64 and resubmitted as [issue #7188](https://github.com/github/awesome-copilot/issues/7188) with plugin path `plugins/rush-cloud`; automated intake passed, labelled ready-for-review. | Maintainer review. |
 
 ## Not submitted
 
