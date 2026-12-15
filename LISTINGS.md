@@ -129,6 +129,7 @@ Last checked: 2026-12-14.
 | FutureTools | Submitted 2026-12-15 through its public form (no account): Generative Code, Paid, contact@phoenix.so. "Matt will review it." | Wait for review. |
 | Insidr | Submitted 2026-12-15 through its public form (no account): AI Developer Tools, Paid. Confirmation sent to contact@phoenix.so; no promise of a listing. | Wait for review. |
 | The AI Agent Index | Submitted 2026-12-15 as a free listing (no account): AI Coding Agents, autonomous engineer, $40 a month, MCP server. "Submission received"; free listings go live in weekly batches and do not link to the site. The $39 Editorial Review is the owner's call. | Wait for the go-live email to contact@phoenix.so. |
+| Best AI Tools (bestaitools.com) | Suggested 2026-12-15 through its public form (no account): "it may take us a few days to review each tool suggestion". | Wait for review. |
 | github/awesome-copilot (41k stars) | [Issue #6968](https://github.com/github/awesome-copilot/issues/6968) was rejected 2026-12-15: the root install gave Copilot the server and no skills, and the root `onboardingSkill` path was missing. Fixed in #63 and #64 and resubmitted as [issue #7188](https://github.com/github/awesome-copilot/issues/7188) with plugin path `plugins/rush-cloud`; automated intake passed, labelled ready-for-review. | Maintainer review. |
 
 ## Not submitted
@@ -166,6 +167,7 @@ Last checked: 2026-12-14.
 | StartupInspire, Startupbase, mcpservers.com | Checked 2026-12-15: need an account (StartupInspire's also has a terms box). |
 | Startup Stash | Checked 2026-12-15: a free listing needs their badge on getrush.ai; otherwise $19 to $199. |
 | KillerStartups | Checked 2026-12-15: submission starts with a newsletter sign-up. |
+| AI Valley | Tried 2026-12-15: its public form answers "There was an error trying to send your message" on every submit (its mail is broken). Retry later. |
 | kodustech/awesome-ai-code-review | Checked 2026-12-14: no merge since 2026-06-28 and a queue of unmerged tool PRs; run by Kodus, a code-review vendor. |
 | rdmgator12/awesome-claude-connectors | Checked 2026-12-14: lists only connectors in Anthropic's official Connectors Directory. Eligible once Rush is in that directory (PHNX-4631). |
 | bh-rat/awesome-mcp-enterprise | Checked 2026-12-14: lists infrastructure for building, hosting and securing MCP servers, not MCP servers. |
