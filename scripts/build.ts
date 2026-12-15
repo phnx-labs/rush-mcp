@@ -41,6 +41,8 @@ const files: Record<string, unknown> = {
     $schema: "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
     mcpServers: { [name]: { type: "streamable-http", url } },
   },
+  // Antigravity reads mcp.json only behind its enable-agent-plugins-spec flag; by default it reads this.
+  [`${claudeDir}/mcp_config.json`]: { mcpServers: { [name]: { serverUrl: url } } },
   "plugin.json": {
     $schema: "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
     ...identity,

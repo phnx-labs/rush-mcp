@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "rush": {
+      "serverUrl": "https://api.phoenix.so/mcp"
+    }
+  }
+}
