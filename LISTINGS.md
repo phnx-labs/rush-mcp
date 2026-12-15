@@ -123,9 +123,9 @@ Last checked: 2026-12-14.
 |---|---|---|
 | AlternativeTo | Submitted as "Rush Cloud" from the owner's account 2026-12-13; tags (AI agent, AI coding assistant, code review, task automation, recurring tasks) and Commercial pricing ($40 to $300 a month) added 2026-12-14. In the free review queue. | Wait, or the owner pays $25 for priority review. |
 | SaaSHub | [saashub.com/rush-cloud](https://www.saashub.com/rush-cloud) submitted from the owner's account; pricing filled and the listing verified 2026-12-14. Pending approval (a week to months). | Wait, or the owner pays for Priority+. |
-| G2 | Owner signed in; Add Product started 2026-12-14. The form's website field ignores automated input, so Verify URL stays disabled. | The owner pastes `https://getrush.ai/pricing/` and clicks Verify URL; an agent fills in the rest. |
+| G2 | Owner signed in (personal Gmail account); Add Product filled in 2026-12-14: URL verified with `https://getrush.ai/`, company step done (Rush, Phoenix Horizon, logo, description), cross-listed to Capterra, GetApp and Software Advice. Not confirmed submitted: no G2 email and myG2 lists no products as of 2026-12-15. | The owner ticks G2's Privacy Policy and Terms of Use boxes and clicks Submit. |
+| Launching Next | Free form filled in 2026-12-15 in the owner's work Arc: name, URL, headline, description, tags; newsletter unticked. | The owner adds a name, an email, the funding and marketing answers and the anti-bot sum, then clicks Submit Startup. The $99 one-day review is optional. |
 | Glama | Lists [`so.phoenix/rush`](https://glama.ai/mcp/connectors/so.phoenix/rush) from the registry. Ownership verified 2026-11-12 through `https://phoenix.so/.well-known/glama.json` (getrush.ai Google account). Unhealthy: its health check calls `/mcp` with no credentials and gets 401 `AUTH_FAILED`. | Add a test profile under Admin → Test profile. It needs a standing Rush credential (OAuth sign-in or an API key header); the owner picks which account. |
-| awesome-remote-mcp-servers | Not filed. | Its CONTRIBUTING needs a Glama connector badge, an endpoint that answers `initialize`, a page on our own website linking to the Glama connector (a README does not count) and a star on the repo from the PR's account. Fix the Glama row first, then add the link on getrush.ai. punkpeye/awesome-mcp-servers sends remote-only servers here. |
 | github/awesome-copilot (41k stars) | [Issue #6968](https://github.com/github/awesome-copilot/issues/6968) was rejected 2026-12-15: the root install gave Copilot the server and no skills, and the root `onboardingSkill` path was missing. Fixed in #63 and #64 and resubmitted as [issue #7188](https://github.com/github/awesome-copilot/issues/7188) with plugin path `plugins/rush-cloud`; automated intake passed, labelled ready-for-review. | Maintainer review. |
 
 ## Not submitted
@@ -153,6 +153,9 @@ Last checked: 2026-12-14.
 | biTQ-m/awesome-antigravity-plugins | Checked 2026-12-14: lists only integrations built for Antigravity. Eligible once rush-mcp documents an Antigravity install. |
 | mb-mal/awesome-ai-agents-frameworks, Salesably/awesome-ai-agents-for-sales | Checked 2026-12-14: lists agent frameworks and sales agents; Rush is neither. |
 | helloianneo/awesome-claude-code-skills | Checked 2026-12-14: one person's curated picks in Chinese, no outside entries merged. |
+| dalisoft/awesome-ai-coding | Checked 2026-12-15: Orchestrators needs a repo at least 60 days old with 50 stars (rush-mcp: created 2026-11-04, 0 stars). |
+| agamm/awesome-ai-sre | Checked 2026-12-15: wants SRE-specific tools with SOC 2, named customers or a top-3 Product Hunt finish. |
+| SaaSworthy | Checked 2026-12-15: the free listing goes through a "Talk to Us" sales form, a message from the owner. |
 | kodustech/awesome-ai-code-review | Checked 2026-12-14: no merge since 2026-06-28 and a queue of unmerged tool PRs; run by Kodus, a code-review vendor. |
 | rdmgator12/awesome-claude-connectors | Checked 2026-12-14: lists only connectors in Anthropic's official Connectors Directory. Eligible once Rush is in that directory (PHNX-4631). |
 | bh-rat/awesome-mcp-enterprise | Checked 2026-12-14: lists infrastructure for building, hosting and securing MCP servers, not MCP servers. |
