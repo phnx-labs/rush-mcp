@@ -36,6 +36,11 @@ const files: Record<string, unknown> = {
     $schema: "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
     mcpServers: { [name]: { type: "streamable-http", url } },
   },
+  [`${claudeDir}/plugin.json`]: { $schema: "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json", ...identity },
+  [`${claudeDir}/mcp.json`]: {
+    $schema: "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+    mcpServers: { [name]: { type: "streamable-http", url } },
+  },
   "plugin.json": {
     $schema: "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
     ...identity,
