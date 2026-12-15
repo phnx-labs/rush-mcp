@@ -89,6 +89,8 @@ Last checked: 2026-12-14.
 | WagnerAgent/awesome-mcp-servers-devops | [PR #197](https://github.com/WagnerAgent/awesome-mcp-servers-devops/pull/197) | Opened 2026-12-14: one row at the bottom of Coding Agents. Its last merge was 2026-11-12. |
 | aliammari1/awesome-ai-tools | [Issue #774](https://github.com/aliammari1/awesome-ai-tools/issues/774) | Filed 2026-12-14 through its tool form: ai-agents, paid, links getrush.ai, affiliation disclosed. A maintainer turns it into a PR. |
 | sylviangth/awesome-remote-mcp-servers | [PR #796](https://github.com/sylviangth/awesome-remote-mcp-servers/pull/796) | Opened 2026-12-14: an entry at the bottom of Developer Tools. Its last merge was 2026-11-23, and hundreds of PRs are queued. |
+| AIAnytime/Awesome-MCP-Servers | [PR #1155](https://github.com/AIAnytime/Awesome-MCP-Servers/pull/1155) | Opened 2026-12-14: `servers/rush.json` plus its README line in Agents, IDEs & developer tools. Merged once it lists the server on mcp.aianytime.net with a nightly status check. |
+| NipunaRanasinghe/awesome-ai-agents | [PR #340](https://github.com/NipunaRanasinghe/awesome-ai-agents/pull/340) | Opened 2026-12-14: a row in EMERGING.md under Deployment, linking phnx-labs/rush-mcp. Moves to the main list at 50 stars. |
 | michielhdoteth/awesome-ai-agent-tools | [PR #425](https://github.com/michielhdoteth/awesome-ai-agent-tools/pull/425) | Opened 2026-12-14: `plugins/catalog.json`, Claude Code. Its validator passed; catalog-only PRs auto-merge once conflict-free. |
 | MobinX/awesome-mcp-list | [PR #1938](https://github.com/MobinX/awesome-mcp-list/pull/1938) | Opened 2026-12-12. The list asks for the server's source repository; this repo holds the manifests, so it may be closed. |
 | YuzeHao2023/Awesome-MCP-Servers | [PR #1317](https://github.com/YuzeHao2023/Awesome-MCP-Servers/pull/1317) | Opened 2026-12-12. Few outside PRs merge there. |
@@ -146,6 +148,8 @@ Last checked: 2026-12-14.
 | karanb192/awesome-claude-code-mods | Checked 2026-12-14: catalogues plugins that ship hook modules; Rush ships skills and an MCP server, no hooks. |
 | steven2358/awesome-generative-ai | Checked 2026-12-14: pull requests restricted to collaborators since 2026-11-20. |
 | biTQ-m/awesome-antigravity-plugins | Checked 2026-12-14: lists only integrations built for Antigravity. Eligible once rush-mcp documents an Antigravity install. |
+| mb-mal/awesome-ai-agents-frameworks, Salesably/awesome-ai-agents-for-sales | Checked 2026-12-14: lists agent frameworks and sales agents; Rush is neither. |
+| helloianneo/awesome-claude-code-skills | Checked 2026-12-14: one person's curated picks in Chinese, no outside entries merged. |
 | agent-analytics/awesome-multi-agent-orchestrators | Checked 2026-12-14: new entries need 10 stars on the linked repo. |
 | webfuse-com/awesome-claude | Checked 2026-12-14: open-source projects only, last merge 2026-06-12. |
 
