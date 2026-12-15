@@ -126,6 +126,9 @@ Last checked: 2026-12-14.
 | SaaSHub | [saashub.com/rush-cloud](https://www.saashub.com/rush-cloud) submitted from the owner's account; pricing filled and the listing verified 2026-12-14. Pending approval (a week to months). | Wait, or the owner pays for Priority+. |
 | G2 | Owner signed in (personal Gmail account); Add Product filled in 2026-12-14: URL verified with `https://getrush.ai/`, company step done (Rush, Phoenix Horizon, logo, description), cross-listed to Capterra, GetApp and Software Advice. Not confirmed submitted: no G2 email and myG2 lists no products as of 2026-12-15. | The owner ticks G2's Privacy Policy and Terms of Use boxes and clicks Submit. |
 | Launching Next | Submitted by the owner 2026-12-15 (submission 202537): in the free queue, estimated wait 4 months. | Wait; the fast-track upgrade is optional and the owner's call. |
+| FutureTools | Submitted 2026-12-15 through its public form (no account): Generative Code, Paid, contact@phoenix.so. "Matt will review it." | Wait for review. |
+| Insidr | Submitted 2026-12-15 through its public form (no account): AI Developer Tools, Paid. Confirmation sent to contact@phoenix.so; no promise of a listing. | Wait for review. |
+| The AI Agent Index | Submitted 2026-12-15 as a free listing (no account): AI Coding Agents, autonomous engineer, $40 a month, MCP server. "Submission received"; free listings go live in weekly batches and do not link to the site. The $39 Editorial Review is the owner's call. | Wait for the go-live email to contact@phoenix.so. |
 | github/awesome-copilot (41k stars) | [Issue #6968](https://github.com/github/awesome-copilot/issues/6968) was rejected 2026-12-15: the root install gave Copilot the server and no skills, and the root `onboardingSkill` path was missing. Fixed in #63 and #64 and resubmitted as [issue #7188](https://github.com/github/awesome-copilot/issues/7188) with plugin path `plugins/rush-cloud`; automated intake passed, labelled ready-for-review. | Maintainer review. |
 
 ## Not submitted
@@ -156,6 +159,10 @@ Last checked: 2026-12-14.
 | dalisoft/awesome-ai-coding | Checked 2026-12-15: Orchestrators needs a repo at least 60 days old with 50 stars (rush-mcp: created 2026-11-04, 0 stars). |
 | agamm/awesome-ai-sre | Checked 2026-12-15: wants SRE-specific tools with SOC 2, named customers or a top-3 Product Hunt finish. |
 | SaaSworthy | Checked 2026-12-15: the free listing goes through a "Talk to Us" sales form, a message from the owner. |
+| AI Agents Directory, ToolPilot, Dang | Checked 2026-12-15: a free listing requires their badge with a backlink on getrush.ai (a rush/web change); otherwise paid ($19 to $49). |
+| Aixploria | Checked 2026-12-15: no free listings, from $79. |
+| AI Agent Store (aiagentstore.ai) | Checked 2026-12-15: needs an account sign-up. |
+| aitoolsdirectory.com | Checked 2026-12-15: lists consumer tools only and discards descriptions written with AI tools. |
 | kodustech/awesome-ai-code-review | Checked 2026-12-14: no merge since 2026-06-28 and a queue of unmerged tool PRs; run by Kodus, a code-review vendor. |
 | rdmgator12/awesome-claude-connectors | Checked 2026-12-14: lists only connectors in Anthropic's official Connectors Directory. Eligible once Rush is in that directory (PHNX-4631). |
 | bh-rat/awesome-mcp-enterprise | Checked 2026-12-14: lists infrastructure for building, hosting and securing MCP servers, not MCP servers. |
