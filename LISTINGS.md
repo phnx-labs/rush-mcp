@@ -41,6 +41,7 @@ Last checked: 2026-12-14.
 | kailiu42/awesome-coding-agents | [CLI Agent Helpers](https://github.com/kailiu42/awesome-coding-agents#cli-agent-helpers) | Merged 2026-12-15 in [PR #165](https://github.com/kailiu42/awesome-coding-agents/pull/165), linking phnx-labs/rush-mcp, tagged `hosted` and `commercial` at the maintainer's request. |
 | mcphub.nvim registry | [`rush`](https://ravitemer.github.io/mcp-registry/registry.json) | Merged 2026-12-15 in [ravitemer/mcp-registry#144](https://github.com/ravitemer/mcp-registry/pull/144) as `servers/rush.yaml`, `officialRegistryName: so.phoenix/rush`; in the published registry.json the same day. |
 | michielhdoteth/awesome-ai-agent-tools | `plugins/catalog.json`, id `rush-cloud` (Claude Code) | Merged 2026-12-15 in [PR #425](https://github.com/michielhdoteth/awesome-ai-agent-tools/pull/425) after a conflict with another new entry was resolved. |
+| G2 | [Rush, by Phoenix Horizon](https://www.g2.com/products/phoenix-horizon-rush/reviews) | Live, found 2026-12-15 (category AI Agent Builders Software, unclaimed profile, 0 reviews). Claiming it needs a business email on myG2. |
 | cursor.directory | [plugin page](https://cursor.directory/plugins/rush-2) (slug `rush` was taken) | Public as of 2026-12-09; cursor.directory now redirects to grok-build.directory. The page lists the MCP server and the six skills. Its MCP submit path (`/mcp/new`) redirects to the plugin form, so there is no separate MCP entry. No logo (the form takes a file only). |
 | mcpservers.org | [`phnx-labs/rush-mcp`](https://mcpservers.org/servers/phnx-labs/rush-mcp) and [`getrush-ai-docs-concepts-mcp-server`](https://mcpservers.org/servers/getrush-ai-docs-concepts-mcp-server) | Free listings, links `rel=nofollow`. Premium ($39 one-time, not bought) adds an official badge, search priority, review within 24 hours and a dofollow link. |
 | awesome-codex-plugins (HOL) | [README entry](https://github.com/hashgraph-online/awesome-codex-plugins#readme) | Merged 2026-11-12 in [PR #710](https://github.com/hashgraph-online/awesome-codex-plugins/pull/710) after the logo dropped under their 50 KB icon limit (#13). The listing can be claimed at hol.org/guard/plugins with a GitHub sign-in. |
@@ -96,6 +97,8 @@ Last checked: 2026-12-14.
 | aliammari1/awesome-ai-tools | [Issue #774](https://github.com/aliammari1/awesome-ai-tools/issues/774) | Filed 2026-12-14 through its tool form: ai-agents, paid, links getrush.ai, affiliation disclosed. A maintainer turns it into a PR. |
 | sylviangth/awesome-remote-mcp-servers | [PR #796](https://github.com/sylviangth/awesome-remote-mcp-servers/pull/796) | Opened 2026-12-14: an entry at the bottom of Developer Tools. Its last merge was 2026-11-23, and hundreds of PRs are queued. |
 | AIAnytime/Awesome-MCP-Servers | [PR #1155](https://github.com/AIAnytime/Awesome-MCP-Servers/pull/1155) | Opened 2026-12-14: `servers/rush.json` plus its README line in Agents, IDEs & developer tools. Merged once it lists the server on mcp.aianytime.net with a nightly status check. |
+| ToolPilot | Free listing (backlink) | Submitted 2026-12-15 through their form as contact@phoenix.so, backlink https://getrush.ai/docs/concepts/mcp-server/; thank-you page "Your submission has been received". Free review takes up to 60 days. |
+| Dang | Free listing (backlink) | Sign-in link sent to contact@phoenix.so 2026-12-15; listing not yet submitted. |
 | jqueryscript/awesome-claude-code | [PR #1197](https://github.com/jqueryscript/awesome-claude-code/pull/1197) | Opened 2026-12-14: one line at the end of Claude Plugins. The maintainer adds resources in batches, last on 2026-11-30. |
 | MobinX/awesome-mcp-list | [PR #1938](https://github.com/MobinX/awesome-mcp-list/pull/1938) | Opened 2026-12-12. The list asks for the server's source repository; this repo holds the manifests, so it may be closed. |
 | YuzeHao2023/Awesome-MCP-Servers | [PR #1317](https://github.com/YuzeHao2023/Awesome-MCP-Servers/pull/1317) | Opened 2026-12-12. Few outside PRs merge there. |
@@ -125,7 +128,6 @@ Last checked: 2026-12-14.
 |---|---|---|
 | AlternativeTo | Submitted as "Rush Cloud" from the owner's account 2026-12-13; tags (AI agent, AI coding assistant, code review, task automation, recurring tasks) and Commercial pricing ($40 to $300 a month) added 2026-12-14. In the free review queue. | Wait, or the owner pays $25 for priority review. |
 | SaaSHub | [saashub.com/rush-cloud](https://www.saashub.com/rush-cloud) submitted from the owner's account; pricing filled and the listing verified 2026-12-14. Pending approval (a week to months). | Wait, or the owner pays for Priority+. |
-| G2 | Owner signed in (personal Gmail account); Add Product filled in 2026-12-14: URL verified with `https://getrush.ai/`, company step done (Rush, Phoenix Horizon, logo, description), cross-listed to Capterra, GetApp and Software Advice. Not confirmed submitted: no G2 email and myG2 lists no products as of 2026-12-15. | The owner ticks G2's Privacy Policy and Terms of Use boxes and clicks Submit. |
 | Launching Next | Submitted by the owner 2026-12-15 (submission 202537): in the free queue, estimated wait 4 months. | Wait; the fast-track upgrade is optional and the owner's call. |
 | FutureTools | Submitted 2026-12-15 through its public form (no account): Generative Code, Paid, contact@phoenix.so. "Matt will review it." | Wait for review. |
 | Insidr | Submitted 2026-12-15 through its public form (no account): AI Developer Tools, Paid. Confirmation sent to contact@phoenix.so; no promise of a listing. | Wait for review. |
@@ -160,15 +162,15 @@ Last checked: 2026-12-14.
 | dalisoft/awesome-ai-coding | Checked 2026-12-15: Orchestrators needs a repo at least 60 days old with 50 stars (rush-mcp: created 2026-11-04, 0 stars). |
 | agamm/awesome-ai-sre | Checked 2026-12-15: wants SRE-specific tools with SOC 2, named customers or a top-3 Product Hunt finish. |
 | SaaSworthy | Checked 2026-12-15: the free listing goes through a "Talk to Us" sales form, a message from the owner. |
-| AI Agents Directory, ToolPilot, Dang | Checked 2026-12-15: a free listing requires their badge with a backlink on getrush.ai (a rush/web change); otherwise paid ($19 to $49). |
 | Aixploria | Checked 2026-12-15: no free listings, from $79. |
+| Startup Stash | Checked 2026-12-15: free listings ended; the cheapest is a $19 editor review, not refunded on a no. Its tool pages link out followed (`rel="noopener external"`). Ahrefs DR 67. |
+| AI Agents Directory | Free listing needs a sign-in and their badge; the link on getrush.ai is live (rush/web 0.12.312), not yet submitted. |
 | NipunaRanasinghe/awesome-ai-agents | [PR #340](https://github.com/NipunaRanasinghe/awesome-ai-agents/pull/340) closed 2026-12-15: the list takes projects whose agent code lives in the repo, and the agent runs in Rush's cloud. |
 | TopAI.tools, Easy With AI, Aitoolnet | Checked 2026-12-15: paid only ($47, $125 and $9.90 one-time). |
 | There's An AI For That, Toolify | Checked 2026-12-15: need an account sign-up, and the launch plans are paid. |
 | AI Agent Store (aiagentstore.ai) | Checked 2026-12-15: needs an account sign-up. |
 | aitoolsdirectory.com | Checked 2026-12-15: lists consumer tools only and discards descriptions written with AI tools. |
 | StartupInspire, Startupbase, mcpservers.com | Checked 2026-12-15: need an account (StartupInspire's also has a terms box). |
-| Startup Stash | Checked 2026-12-15: a free listing needs their badge on getrush.ai; otherwise $19 to $199. |
 | KillerStartups | Checked 2026-12-15: submission starts with a newsletter sign-up. |
 | AI Valley | Tried 2026-12-15: its public form answers "There was an error trying to send your message" on every submit (its mail is broken). Retry later. |
 | kodustech/awesome-ai-code-review | Checked 2026-12-14: no merge since 2026-06-28 and a queue of unmerged tool PRs; run by Kodus, a code-review vendor. |
