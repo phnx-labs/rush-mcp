@@ -39,7 +39,7 @@ const files: Record<string, unknown> = {
   "plugin.json": {
     $schema: "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
     ...identity,
-    extensions: { "com.openai": { interface: ui, onboardingSkill, review } },
+    extensions: { "com.openai": { interface: ui, onboardingSkill: onboardingSkill.replace("./", `./${claudeDir}/`), review } },
   },
   "gemini-extension.json": { name: plugin, version, description, contextFileName: "GEMINI.md", mcpServers: { [name]: { httpUrl: url } } },
   "server.json": {
