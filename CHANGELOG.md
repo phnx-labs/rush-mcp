@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- The root `plugin.json` points `onboardingSkill` at `./plugins/rush-cloud/skills/get-started/SKILL.md`, where the skill is; it named `./skills/get-started/SKILL.md`, which does not exist at the root. The README adds GitHub Copilot CLI: `copilot plugin install rush-cloud@phoenix` from this marketplace installs the six skills and the `rush` server, where installing the repository root installed neither skill. Raised when github/awesome-copilot rejected issue #6968.
+
 ## 1.2.7 (2026-12-14)
 
 - The Claude plugin's README drops its "Add it" section and no longer reads as a setup step for the GitHub App. Anthropic's directory policy refused 1.2.6 for "Files with commands or web addresses: README.md (install)", though no file had that word.
