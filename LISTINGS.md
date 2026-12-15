@@ -163,6 +163,9 @@ Last checked: 2026-12-14.
 | Aixploria | Checked 2026-12-15: no free listings, from $79. |
 | AI Agent Store (aiagentstore.ai) | Checked 2026-12-15: needs an account sign-up. |
 | aitoolsdirectory.com | Checked 2026-12-15: lists consumer tools only and discards descriptions written with AI tools. |
+| StartupInspire, Startupbase, mcpservers.com | Checked 2026-12-15: need an account (StartupInspire's also has a terms box). |
+| Startup Stash | Checked 2026-12-15: a free listing needs their badge on getrush.ai; otherwise $19 to $199. |
+| KillerStartups | Checked 2026-12-15: submission starts with a newsletter sign-up. |
 | kodustech/awesome-ai-code-review | Checked 2026-12-14: no merge since 2026-06-28 and a queue of unmerged tool PRs; run by Kodus, a code-review vendor. |
 | rdmgator12/awesome-claude-connectors | Checked 2026-12-14: lists only connectors in Anthropic's official Connectors Directory. Eligible once Rush is in that directory (PHNX-4631). |
 | bh-rat/awesome-mcp-enterprise | Checked 2026-12-14: lists infrastructure for building, hosting and securing MCP servers, not MCP servers. |
