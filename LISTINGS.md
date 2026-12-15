@@ -93,7 +93,6 @@ Last checked: 2026-12-14.
 | aliammari1/awesome-ai-tools | [Issue #774](https://github.com/aliammari1/awesome-ai-tools/issues/774) | Filed 2026-12-14 through its tool form: ai-agents, paid, links getrush.ai, affiliation disclosed. A maintainer turns it into a PR. |
 | sylviangth/awesome-remote-mcp-servers | [PR #796](https://github.com/sylviangth/awesome-remote-mcp-servers/pull/796) | Opened 2026-12-14: an entry at the bottom of Developer Tools. Its last merge was 2026-11-23, and hundreds of PRs are queued. |
 | AIAnytime/Awesome-MCP-Servers | [PR #1155](https://github.com/AIAnytime/Awesome-MCP-Servers/pull/1155) | Opened 2026-12-14: `servers/rush.json` plus its README line in Agents, IDEs & developer tools. Merged once it lists the server on mcp.aianytime.net with a nightly status check. |
-| NipunaRanasinghe/awesome-ai-agents | [PR #340](https://github.com/NipunaRanasinghe/awesome-ai-agents/pull/340) | Opened 2026-12-14: a row in EMERGING.md under Deployment, linking phnx-labs/rush-mcp. Moves to the main list at 50 stars. |
 | jqueryscript/awesome-claude-code | [PR #1197](https://github.com/jqueryscript/awesome-claude-code/pull/1197) | Opened 2026-12-14: one line at the end of Claude Plugins. The maintainer adds resources in batches, last on 2026-11-30. |
 | michielhdoteth/awesome-ai-agent-tools | [PR #425](https://github.com/michielhdoteth/awesome-ai-agent-tools/pull/425) | Opened 2026-12-14: `plugins/catalog.json`, Claude Code. Its validator passed; catalog-only PRs auto-merge once conflict-free. |
 | MobinX/awesome-mcp-list | [PR #1938](https://github.com/MobinX/awesome-mcp-list/pull/1938) | Opened 2026-12-12. The list asks for the server's source repository; this repo holds the manifests, so it may be closed. |
@@ -162,6 +161,7 @@ Last checked: 2026-12-14.
 | SaaSworthy | Checked 2026-12-15: the free listing goes through a "Talk to Us" sales form, a message from the owner. |
 | AI Agents Directory, ToolPilot, Dang | Checked 2026-12-15: a free listing requires their badge with a backlink on getrush.ai (a rush/web change); otherwise paid ($19 to $49). |
 | Aixploria | Checked 2026-12-15: no free listings, from $79. |
+| NipunaRanasinghe/awesome-ai-agents | [PR #340](https://github.com/NipunaRanasinghe/awesome-ai-agents/pull/340) closed 2026-12-15: the list takes projects whose agent code lives in the repo, and the agent runs in Rush's cloud. |
 | TopAI.tools, Easy With AI, Aitoolnet | Checked 2026-12-15: paid only ($47, $125 and $9.90 one-time). |
 | There's An AI For That, Toolify | Checked 2026-12-15: need an account sign-up, and the launch plans are paid. |
 | AI Agent Store (aiagentstore.ai) | Checked 2026-12-15: needs an account sign-up. |
