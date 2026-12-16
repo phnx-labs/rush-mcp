@@ -83,7 +83,7 @@ Last checked: 2026-12-14.
 | Directory | Submitted | Waiting on |
 |---|---|---|
 | Docker MCP registry | [PR #7006](https://github.com/docker/mcp-registry/pull/7006) | Maintainer review. SV Atlas's PR #5531 has waited since 2026-10-09. |
-| mcp.so | [issue #7203](https://github.com/chatmcp/mcpso/issues/7203) | Maintainer response. |
+| mcp.so | [issue #7203](https://github.com/chatmcp/mcpso/issues/7203) (still open, no comments) | Live: [mcp.so/server/rush](https://mcp.so/server/rush) ("Rush MCP Server: Tools, Setup & Config", checked 2026-12-16) lists `https://api.phoenix.so/mcp` and links getrush.ai. |
 | treg.to catalog | [superdesigndev/treg#2489](https://github.com/superdesigndev/treg/pull/2489) | Opened 2026-12-09 from phnx-labs/treg `vendor/rush`: start, read and cancel a run on the team's own key. Validator and live verify pass. Open questions for maintainers: per-run price, async shape, org id as a path credential. |
 | GitHub MCP Registry (github.com/mcp) | Nominated 2026-12-08 by email to partnerships@github.com, support request 181043 | GitHub replied 2026-12-10: its automation reads the repository from the official registry entry, which had none. `server.json` names it from 1.2.1; publish 1.2.1 to the official registry, then reply on the request so GitHub re-runs the review. |
 | Cline MCP marketplace | [cline/mcp-marketplace#4642](https://github.com/cline/mcp-marketplace/issues/4642) | Filed 2026-12-09 with `assets/logo-400.png`. Cline CLI 3.0.76 set the server up from `llms-install.md` (correct `cline_mcp_settings.json`, loaded as `streamableHttp`, waiting on OAuth); the browser sign-in was not done headlessly. |
@@ -133,7 +133,7 @@ Last checked: 2026-12-14.
 | Insidr | Submitted 2026-12-15 through its public form (no account): AI Developer Tools, Paid. Confirmation sent to contact@phoenix.so; no promise of a listing. | Wait for review. |
 | The AI Agent Index | Submitted 2026-12-15 as a free listing (no account): AI Coding Agents, autonomous engineer, $40 a month, MCP server. "Submission received"; free listings go live in weekly batches and do not link to the site. The $39 Editorial Review is the owner's call. | Wait for the go-live email to contact@phoenix.so. |
 | Best AI Tools (bestaitools.com) | Suggested 2026-12-15 through its public form (no account): "it may take us a few days to review each tool suggestion". | Wait for review. |
-| github/awesome-copilot (41k stars) | [Issue #6968](https://github.com/github/awesome-copilot/issues/6968) was rejected 2026-12-15: the root install gave Copilot the server and no skills, and the root `onboardingSkill` path was missing. Fixed in #63 and #64 and resubmitted as [issue #7188](https://github.com/github/awesome-copilot/issues/7188) with plugin path `plugins/rush-cloud`; automated intake passed, labelled ready-for-review. | Maintainer review. |
+| github/awesome-copilot (41k stars) | [Issue #6968](https://github.com/github/awesome-copilot/issues/6968) was rejected 2026-12-15 for packaging (fixed in #63 and #64). The resubmission, [issue #7188](https://github.com/github/awesome-copilot/issues/7188) with plugin path `plugins/rush-cloud`, was rejected 2026-12-16: each skill operates the paid Rush service, Rush's server instructions already cover the create, wait and read loop, and Copilot has its own cloud agent, so the plugin "doesn't add a distinct Copilot workflow beyond the Rush service". | Closed. A new submission needs a Copilot-specific workflow, then a new issue. |
 
 ## Not submitted
 
