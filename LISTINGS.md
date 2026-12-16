@@ -98,7 +98,7 @@ Last checked: 2026-12-14.
 | sylviangth/awesome-remote-mcp-servers | [PR #796](https://github.com/sylviangth/awesome-remote-mcp-servers/pull/796) | Opened 2026-12-14: an entry at the bottom of Developer Tools. Its last merge was 2026-11-23, and hundreds of PRs are queued. |
 | AIAnytime/Awesome-MCP-Servers | [PR #1155](https://github.com/AIAnytime/Awesome-MCP-Servers/pull/1155) | Opened 2026-12-14: `servers/rush.json` plus its README line in Agents, IDEs & developer tools. Merged once it lists the server on mcp.aianytime.net with a nightly status check. |
 | ToolPilot | Free listing (backlink) | Submitted 2026-12-15 through their form as contact@phoenix.so, backlink https://getrush.ai/docs/concepts/mcp-server/; thank-you page "Your submission has been received". Free review takes up to 60 days. |
-| Dang | Free listing (backlink) | Sign-in link sent to contact@phoenix.so 2026-12-15; listing not yet submitted. |
+| Dang | Free listing (backlink) | Submitted 2026-12-15 from the account muqsit@getrush.ai: backlink https://getrush.ai/docs/concepts/mcp-server/ sent for their automatic check; dashboard shows getrush.ai, Free, Pending, payment Not Required. The full listing form opens once the link is verified. |
 | jqueryscript/awesome-claude-code | [PR #1197](https://github.com/jqueryscript/awesome-claude-code/pull/1197) | Opened 2026-12-14: one line at the end of Claude Plugins. The maintainer adds resources in batches, last on 2026-11-30. |
 | MobinX/awesome-mcp-list | [PR #1938](https://github.com/MobinX/awesome-mcp-list/pull/1938) | Opened 2026-12-12. The list asks for the server's source repository; this repo holds the manifests, so it may be closed. |
 | YuzeHao2023/Awesome-MCP-Servers | [PR #1317](https://github.com/YuzeHao2023/Awesome-MCP-Servers/pull/1317) | Opened 2026-12-12. Few outside PRs merge there. |
@@ -164,7 +164,7 @@ Last checked: 2026-12-14.
 | SaaSworthy | Checked 2026-12-15: the free listing goes through a "Talk to Us" sales form, a message from the owner. |
 | Aixploria | Checked 2026-12-15: no free listings, from $79. |
 | Startup Stash | Checked 2026-12-15: free listings ended; the cheapest is a $19 editor review, not refunded on a no. Its tool pages link out followed (`rel="noopener external"`). Ahrefs DR 67. |
-| AI Agents Directory | Free listing needs a sign-in and their badge; the link on getrush.ai is live (rush/web 0.12.312), not yet submitted. |
+| AI Agents Directory | Free listing (badge) | Submitted 2026-12-15 from the account muqsit@getrush.ai; https://aiagentsdirectory.com/agent/rush reads "pending verification by the team". Free listings need their badge on the homepage or footer: added to the getrush.ai footer. |
 | NipunaRanasinghe/awesome-ai-agents | [PR #340](https://github.com/NipunaRanasinghe/awesome-ai-agents/pull/340) closed 2026-12-15: the list takes projects whose agent code lives in the repo, and the agent runs in Rush's cloud. |
 | TopAI.tools, Easy With AI, Aitoolnet | Checked 2026-12-15: paid only ($47, $125 and $9.90 one-time). |
 | There's An AI For That, Toolify | Checked 2026-12-15: need an account sign-up, and the launch plans are paid. |
