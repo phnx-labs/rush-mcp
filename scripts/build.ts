@@ -9,6 +9,14 @@ const { name, plugin, marketplace, version, title, description, summary, url, re
 
 const identity = { name: plugin, version, description, author, homepage, keywords, license: "MIT", repository };
 const mcp = { mcpServers: { [name]: { type: "http", url } } };
+const oauth = new URL(url).origin;
+const openaiAuth = {
+  type: "oauth",
+  authorizationUrl: `${oauth}/oauth/authorize`,
+  tokenUrl: `${oauth}/oauth/token`,
+  registrationUrl: `${oauth}/oauth/register`,
+  client: { mode: "dcr" },
+};
 // Anthropic's directory takes a folder holding only the plugin's own files, so Claude's plugin lives here.
 const claudeDir = `plugins/${plugin}`;
 
@@ -32,9 +40,10 @@ const files: Record<string, unknown> = {
   ".codex-plugin/plugin.json": { ...identity, interface: ui, skills: `./${claudeDir}/skills/`, mcpServers: "./.mcp.json" },
   ".cursor-plugin/plugin.json": { ...identity, author: { name: author.name, email: author.email }, displayName: ui.displayName, logo: ui.logo, skills: `./${claudeDir}/skills/`, mcpServers: "./.mcp.json" },
   ".mcp.json": mcp,
+  // OpenAI's upload reads sign-in from here and does not discover it from the server's metadata.
   "mcp.json": {
     $schema: "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
-    mcpServers: { [name]: { type: "streamable-http", url } },
+    mcpServers: { [name]: { type: "streamable-http", url, extensions: { "com.openai": { auth: openaiAuth } } } },
   },
   [`${claudeDir}/plugin.json`]: { $schema: "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json", ...identity },
   [`${claudeDir}/mcp.json`]: {
