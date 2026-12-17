@@ -1,0 +1,28 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-plugin.v2.schema.json",
+  "manifestVersion": 2,
+  "execution": "declarative",
+  "id": "rush-cloud",
+  "name": "Rush Agents",
+  "version": "1.2.7",
+  "description": "Hand Rush a task: an agent does the work in its own cloud computer and returns a pull request, a report, files or an answer, with a record of what it did.",
+  "author": {
+    "name": "Phoenix Horizon, Inc.",
+    "url": "https://getrush.ai"
+  },
+  "repository": "https://github.com/phnx-labs/rush-mcp",
+  "license": "MIT",
+  "homepage": "https://getrush.ai/docs/concepts/mcp-server/",
+  "icon": "assets/logo.png",
+  "engines": {
+    "orca": ">=1.4.276"
+  },
+  "contributes": {
+    "mcpServers": [
+      {
+        "name": "rush",
+        "url": "https://api.phoenix.so/mcp"
+      }
+    ]
+  }
+}
