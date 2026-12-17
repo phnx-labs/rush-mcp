@@ -57,6 +57,23 @@ const files: Record<string, unknown> = {
     ...identity,
     extensions: { "com.openai": { interface: ui, onboardingSkill: onboardingSkill.replace("./", `./${claudeDir}/`), review } },
   },
+  // Orca's community catalog lists a repository with this file at its root, the `orca-plugin` topic and a v<version> tag.
+  "orca-plugin.json": {
+    $schema: "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-plugin.v2.schema.json",
+    manifestVersion: 2,
+    execution: "declarative",
+    id: plugin,
+    name: ui.displayName,
+    version,
+    description,
+    author: { name: author.name, url: author.url },
+    repository,
+    license: "MIT",
+    homepage,
+    icon: ui.logo.replace(/^\.\//, ""),
+    engines: { orca: ">=1.4.276" },
+    contributes: { mcpServers: [{ name, url }] },
+  },
   "gemini-extension.json": { name: plugin, version, description, contextFileName: "GEMINI.md", mcpServers: { [name]: { httpUrl: url } } },
   "server.json": {
     $schema: "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
