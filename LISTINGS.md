@@ -5,7 +5,7 @@ registry and automation platform, what was submitted there, and what each is
 waiting on. Update a row when its status changes. Submission fields and review
 test cases are in [SUBMISSION.md](SUBMISSION.md).
 
-Last checked: 2026-12-14.
+Last checked: 2026-12-17.
 
 ## What we list
 
@@ -22,10 +22,10 @@ Last checked: 2026-12-14.
 
 | Status | Count | Section |
 |---|---|---|
-| Live | 24 | [Live](#live) |
-| Agent apps and automation platforms, in review or waiting | 11 | [Agent apps and automation platforms](#agent-apps-and-automation-platforms) |
-| Directory PRs and forms in review | 37 | [In review](#in-review) |
-| Started, not finished | 5 | [Started, not finished](#started-not-finished) |
+| Live | 31 | [Live](#live) |
+| Agent apps and automation platforms, in review or waiting | 12 | [Agent apps and automation platforms](#agent-apps-and-automation-platforms) |
+| Directory PRs and forms in review | 39 | [In review](#in-review) |
+| Started, not finished | 9 | [Started, not finished](#started-not-finished) |
 | Not submitted, with the reason | 40 | [Not submitted](#not-submitted) |
 
 ## Live
@@ -41,7 +41,10 @@ Last checked: 2026-12-14.
 | kailiu42/awesome-coding-agents | [CLI Agent Helpers](https://github.com/kailiu42/awesome-coding-agents#cli-agent-helpers) | Merged 2026-12-15 in [PR #165](https://github.com/kailiu42/awesome-coding-agents/pull/165), linking phnx-labs/rush-mcp, tagged `hosted` and `commercial` at the maintainer's request. |
 | mcphub.nvim registry | [`rush`](https://ravitemer.github.io/mcp-registry/registry.json) | Merged 2026-12-15 in [ravitemer/mcp-registry#144](https://github.com/ravitemer/mcp-registry/pull/144) as `servers/rush.yaml`, `officialRegistryName: so.phoenix/rush`; in the published registry.json the same day. |
 | michielhdoteth/awesome-ai-agent-tools | `plugins/catalog.json`, id `rush-cloud` (Claude Code) | Merged 2026-12-15 in [PR #425](https://github.com/michielhdoteth/awesome-ai-agent-tools/pull/425) after a conflict with another new entry was resolved. |
-| G2 | [Rush, by Phoenix Horizon](https://www.g2.com/products/phoenix-horizon-rush/reviews) | Live (category AI Agent Builders Software, 0 reviews). Claimed 2026-12-15 through Google sign-in (claim request 2055983): "Your G2 profile is now claimed". G2's AI-drafted profile sections are not published. |
+| G2 | [Rush, by Phoenix Horizon](https://www.g2.com/products/phoenix-horizon-rush/reviews) | Live (categories Agentic AI Software and AI Agent Builders Software, 0 reviews). Claimed 2026-12-15 through Google sign-in (claim request 2055983). Updated 2026-12-16/17 via myG2: Cross-Marketplaces 3/3 completed (Hosted Deployment + Knowledge Base), overview screenshot saved (`id 2055071`), G2 profile at 4/7 (100% of free tier; remaining 3 require Starter). |
+| Capterra | [capterra.com/p/10314855/Rush/](https://www.capterra.com/p/10314855/Rush/) | Published via unified myG2 dashboard (5/6 completed: long/short descriptions, target market, and 5 screenshots live; only optional video blank). Checked 2026-12-17. |
+| GetApp | [getapp.com/all-software/a/rush-3/](https://www.getapp.com/all-software/a/rush-3/) | Published via unified myG2 dashboard (5/6 completed: descriptions, benefits, tagline, and screenshots live; only optional video blank). Checked 2026-12-17. |
+| Software Advice | [softwareadvice.com/product/822391-Rush/](https://www.softwareadvice.com/product/822391-Rush/) | Published via unified myG2 dashboard (2/3 completed: long description live; only optional video blank). Checked 2026-12-17. |
 | cursor.directory | [plugin page](https://cursor.directory/plugins/rush-2) (slug `rush` was taken) | Public as of 2026-12-09; cursor.directory now redirects to grok-build.directory. The page lists the MCP server and the six skills. Its MCP submit path (`/mcp/new`) redirects to the plugin form, so there is no separate MCP entry. No logo (the form takes a file only). |
 | mcpservers.org | [`phnx-labs/rush-mcp`](https://mcpservers.org/servers/phnx-labs/rush-mcp) and [`getrush-ai-docs-concepts-mcp-server`](https://mcpservers.org/servers/getrush-ai-docs-concepts-mcp-server) | Free listings, links `rel=nofollow`. Premium ($39 one-time, not bought) adds an official badge, search priority, review within 24 hours and a dofollow link. |
 | awesome-codex-plugins (HOL) | [README entry](https://github.com/hashgraph-online/awesome-codex-plugins#readme) | Merged 2026-11-12 in [PR #710](https://github.com/hashgraph-online/awesome-codex-plugins/pull/710) after the logo dropped under their 50 KB icon limit (#13). The listing can be claimed at hol.org/guard/plugins with a GitHub sign-in. |
@@ -133,6 +136,7 @@ Last checked: 2026-12-14.
 | Insidr | Submitted 2026-12-15 through its public form (no account): AI Developer Tools, Paid. Confirmation sent to contact@phoenix.so; no promise of a listing. | Wait for review. |
 | The AI Agent Index | Submitted 2026-12-15 as a free listing (no account): AI Coding Agents, autonomous engineer, $40 a month, MCP server. "Submission received"; free listings go live in weekly batches and do not link to the site. The $39 Editorial Review is the owner's call. | Wait for the go-live email to contact@phoenix.so. |
 | Best AI Tools (bestaitools.com) | Suggested 2026-12-15 through its public form (no account): "it may take us a few days to review each tool suggestion". | Wait for review. |
+| StackShare | Signed in as `MN` on `arc-work`; filled full "List a New Tool" form for Rush Cloud (`getrush.ai`, `/docs/`, descriptions, features, square logo) on 2026-12-16 and 2026-12-17. Every submit failed with StackShare's own backend error: "Our categorization service is temporarily unavailable. Please try again in a few minutes." | Retry once StackShare's categorization service recovers. |
 | github/awesome-copilot (41k stars) | [Issue #6968](https://github.com/github/awesome-copilot/issues/6968) was rejected 2026-12-15 for packaging (fixed in #63 and #64). The resubmission, [issue #7188](https://github.com/github/awesome-copilot/issues/7188) with plugin path `plugins/rush-cloud`, was rejected 2026-12-16: each skill operates the paid Rush service, Rush's server instructions already cover the create, wait and read loop, and Copilot has its own cloud agent, so the plugin "doesn't add a distinct Copilot workflow beyond the Rush service". | Closed. A new submission needs a Copilot-specific workflow, then a new issue. |
 
 ## Not submitted
